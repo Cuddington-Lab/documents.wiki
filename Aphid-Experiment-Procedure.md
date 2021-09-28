@@ -2,7 +2,7 @@
 
 *Updated September 10/2021*
 
-| 2 Weeks Prior (Friday)                                       | [1 Week Prior (Thursday/Friday)](##experiment-preparations-(thursday))                               | [Experiment Start (Friday)](##experiment-start-(friday))                                    |
+| 2 Weeks Prior (Friday)                                       | [1 Week Prior (Thursday/Friday)](https://github.com/Cuddington-Lab/documents/wiki/Aphid-Experiment-Procedure#experiment-preparations-thursday)                               | [Experiment Start (Friday)](https://github.com/Cuddington-Lab/documents/wiki/Aphid-Experiment-Procedure#experiment-start-friday)                                    |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | :----------------------------------------------------------- |
 | - Plant 1 tray of pea plants (one seed per pot) and place in growth chamber in the greenhouse (16:8 light:dark, temp?) | - Retrieve 4 plants from the greenhouse growth chambers, place 4 aphids (mature adults without wings) on each plant (Thursday) <br /><br /> - Place plants in incubator at 20C (16:8) for 24 hours (Thursday)<br /><br /> - After 24 hours, remove adult aphids, leave nymphs to develop for 1 week. (Friday) | - Collect 2 week old plants from the greenhouse (9-12 plants depending on how many incubators work) <br /><br /> - One round tray goes in each incubator <br />	 - Three plants per tray <br /> 	- One even-aged adult aphid on     	    each plant (from experimental	    prep) |
 

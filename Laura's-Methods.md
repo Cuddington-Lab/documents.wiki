@@ -4,13 +4,13 @@ Detailed experimental procedures are described below that I used in my study of 
 
 1. [Nematode growth medium (1.0%, 500ml)](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#nematode-growth-medium-10-500-ml)
 
-2. Stock solutions
+2. [Stock solutions](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#stock-solutions)
 
-3. Sterile E. *Coli* broth (1000ml)
+3. [Sterile E. *Coli* broth (1000ml)](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#sterile-e-coli-broth-1000-ml)
 
-4. Wire platinum spatula
+4. [Wire platinum spatula](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#wire-platinum-spatula)
 
-5. Creating a one week old nematode stock plate
+5. [Creating a one week old nematode stock plate](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#creating-a-one-week-old-nematode-stock-plate)
 
 6. Pouring cuvettes
 

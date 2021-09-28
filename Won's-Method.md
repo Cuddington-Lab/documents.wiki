@@ -2,25 +2,23 @@
 
 ## Contents
 
--  *C. elegans Experiment Methods (Won's methods) - By Kyla*
+-  [*Overall scope*](https://github.com/Cuddington-Lab/documents/wiki/Won's-Method#overall-scope)
 
--  [*Overall scope*](overall-scope)
+-  [*Preparing Agar Plates*](https://github.com/Cuddington-Lab/documents/wiki/Won's-Method#preparing-agar-plates)
 
--  [*Preparing Agar Plates*](preparing-agar-plates)
+-  [*Making standardized E. coli culture*](https://github.com/Cuddington-Lab/documents/wiki/Won's-Method#making-standardized-e-coli-culture)
 
--  [*Making standardized E. coli culture*](making-standardized-e.coli-culture)
+-  [*Inoculating plates with E. coli*](https://github.com/Cuddington-Lab/documents/wiki/Won's-Method#inoculating-plates-with-e-coli)
 
--  [*Inoculating plates with E. coli*](inoculating-plates-with-e.coli)
+-  [*Maintaining Worm Stock plates*](https://github.com/Cuddington-Lab/documents/wiki/Won's-Method#maintaining-worm-stock-plates)
 
--  [*Maintaining Worm Stock plates*](maintaining-worm-stock-plates)
+-  [*Creating Age Synchronization of Worms*](https://github.com/Cuddington-Lab/documents/wiki/Won's-Method#creating-age-synchronization-of-worms)
 
--  [*Creating Age Synchronization of Worms*](creating-age-synchronization-of-worms)
+-  [*Experiment set-up*](https://github.com/Cuddington-Lab/documents/wiki/Won's-Method#experiment-set-up)
 
--  [*Experiment set-up*](experiment-setup)
+-  [*Creating a Temperature series and sending it to Memmert Incubators*](https://github.com/Cuddington-Lab/documents/wiki/Won's-Method#creating-a-temperature-series-and-sending-it-to-memmert-incubators)
 
--  [*Creating a Temperature series and sending it to Memmert Incubators*](creating-a-temperature-series-and-sending-it-to-memmert-incubators)
-
--  [*Experiment takedown: Counting*](experiment-takedown:-counting)
+-  [*Experiment takedown: Counting*](https://github.com/Cuddington-Lab/documents/wiki/Won's-Method#experiment-takedown-counting)
 
 
 C. elegans Experiment Methods (Won's methods) - By Kyla

@@ -2,7 +2,7 @@ Detailed experimental procedures are described below that I used in my study of 
 
 ## Contents
 
-1. Nematode growth medium (1.0%, 500ml)
+1. [Nematode growth medium (1.0%, 500ml)](
 
 2. Stock solutions
 

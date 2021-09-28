@@ -12,29 +12,29 @@ Detailed experimental procedures are described below that I used in my study of 
 
 5. [Creating a one week old nematode stock plate](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#creating-a-one-week-old-nematode-stock-plate)
 
-6. Pouring cuvettes
+6. [Pouring cuvettes](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#pouring-cuvettes)
 
-7. Adding E.coli to cuvettes
+7. [Adding E.coli to cuvettes](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#adding-e-coli-to-cuvettes)
 
-8. Moving male nematodes to cuvettes
+8. [Moving male nematodes to cuvettes](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#moving-male-nematodes-to-cuvettes)
 
-9. Applying stress
+9. [Applying stress](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#applying-stress)
 
-10. Homogenizing the cuvettes
+10. [Homogenizing the cuvettes](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#homogenizing-the-cuvettes)
 
-11. Saline solution 0.9% (15 ml per cuvette)
+11. [Saline solution 0.9% (15 ml per cuvette)](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#saline-solution-09-15-ml-per-cuvette)
 
-12. Dilution series 
+12. [Dilution series](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#dilution-series)
 
-13. Agar for colony plate count (1L,15 ml per plate)
+13. [Agar for colony plate count (1L,15 ml per plate)](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#agar-for-colony-plate-count-1-l-15-ml-per-plate)
 
-14. Cleaning Nematode Stocks
+14. [Cleaning Nematode Stocks](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#cleaning-nematode-stocks)
 
-15. E.coli culture 
+15. [E.coli culture](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#e-coli-culture)
 
-16. Microscope camera settings
+16. [Microscope camera settings](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#microscope-camera-settings)
 
-17. Summary of experiment
+17. [Summary of experiment](https://github.com/Cuddington-Lab/documents/wiki/Laura's-Methods#summary-of-experiment)
 
 
 ## Nematode growth medium (1.0%, 500 ml)

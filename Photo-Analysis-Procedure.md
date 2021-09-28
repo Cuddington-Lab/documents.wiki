@@ -38,4 +38,4 @@
 
 3. the aphids circled in red are examples of aphids that should not be counted
 
-   ![here's a picture](C:\Users\tando\Documents\Cuddington Lab\PA.jpg)
+   ![xyz](https://github.com/Cuddington-Lab/documents/blob/main/PA.jpg)

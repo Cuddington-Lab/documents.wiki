@@ -2,15 +2,15 @@
 
 ## Contents
 
-1. [Network Information](https://github.com/Cuddington-Lab/documents/wiki/Memmert-Icubators#network-information)
+1. [Network Information](https://github.com/Cuddington-Lab/documents/wiki/Memmert-Incubators#network-information)
 
-2. [Interacting via Celcius](https://github.com/Cuddington-Lab/documents/wiki/Memmert-Icubators#interacting-via-celcius)
+2. [Interacting via Celcius](https://github.com/Cuddington-Lab/documents/wiki/Memmert-Incubators#interacting-via-celcius)
 
-3. [Generating Temperature Series](https://github.com/Cuddington-Lab/documents/wiki/Memmert-Icubators#generating-temperature-series)
+3. [Generating Temperature Series](https://github.com/Cuddington-Lab/documents/wiki/Memmert-Incubators#generating-temperature-series)
 
-4. [Running a Temperature Series](https://github.com/Cuddington-Lab/documents/wiki/Memmert-Icubators#running-a-temperature-series)
+4. [Running a Temperature Series](https://github.com/Cuddington-Lab/documents/wiki/Memmert-Incubators#running-a-temperature-series)
 
-5. [HOBOware](https://github.com/Cuddington-Lab/documents/wiki/Memmert-Icubators#hoboware)
+5. [HOBOware](https://github.com/Cuddington-Lab/documents/wiki/Memmert-Incubators#hoboware)
 
 
 ## Network Information

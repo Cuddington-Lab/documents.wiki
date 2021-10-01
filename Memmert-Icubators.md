@@ -17,13 +17,13 @@
 
 There are 6 network-capable incubators, they are numbered 1-6, incubator 1 is in the bottom-left corner of the matrix, 3 is on the bottom-right, 4 is on the top-left, and 6 is on the top-right. Their networking information is currently (April 2014) taped to the front of each incubator. Here is that information once more (Incubator \# \| MAC address \| Assigned IP):
 
-1 \| 08 BB CC 05 28 9D \| 129.97.24.194
+1 \| 08 BB CC 05 28 9D \| 129.97.24.194 (not working... flashing lights etc)
 
-2 \| 08 BB CC 05 28 A4 \| 129.97.24.191 (CURRENTLY NOT WORKING)
+2 \| 08 BB CC 05 28 A4 \| 129.97.24.191 (has never communicated via ethernet)
 
 3 \| 08 BB CC 05 28 A5 \| 129.97.24.189
 
-4 \| 08 BB CC 05 28 9F \| 129.97.24.198
+4 \| 08 BB CC 05 28 9F \| 129.97.24.198 (not working... flashing lights etc)
 
 5 \| 08 BB CC 05 28 9E \| 129.97.24.197
 
@@ -32,6 +32,8 @@ There are 6 network-capable incubators, they are numbered 1-6, incubator 1 is in
 Each networking card\'s interface can be reached by going to their IP address in a browser. The password is currently still set to it\'s default value of \"XT\".
 
 Note that incubator #2 is currently unreachable in the Celcius software. The IP responds to pings, and the network interface can be reached by going to the IP address in a browser, but Celcius cannot connect to it. There is probably a problem with the connection between networking card and incubator hardware. In April 2014, Paul Miskovic and Tasker reconfigured the Incubator network so that it would work properly with the University of Waterloo network. The IP address for each incubator is statically assigned by IST right now, this seems to have stopped/considerably reduced the number of dropouts when monitoring with Celcius. As stated previously, incubator #2 is still not setup, the network card is properly connected to the network, and can be accessed at 129.97.24.191, but the incubator is not setup with the network card. This could be because of the frequent changes the networking card in incubator #2 has undergone. A Memmert technician installed a new networking card, which Paul Miskovic and Tasker could not even get the university network to recognize, so that card was replaced by the older networking card (same exact model as all other 5 incubators). The card which the network would not even recognize is currently on the shelf above the Celcius-monitoring computer (Won\'s desk).
+
+Currently, #1 and #3 not working, replacement ethernet in #5 <<--- Need to update here with dates etc
 
 ## Interacting via Celcius
 

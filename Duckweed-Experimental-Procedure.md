@@ -73,8 +73,13 @@ Roughly every two weeks (depending on the health of the population), dead duckwe
 Once every month we need to create a new stock population. This is to ensure we have a continuous supply of healthy duckweed.
 
 1. Setup the laminar flow room as outlined in the experimental setup procedure.
+
 2. Throw out oldest stock population. Rinse the utilized beaker and set aside for autoclaving.
+
 3. Using a new autoclaved beaker, add 100ml of hoglands solution.
+
 4. Sterilizing frequently, add 30 fronds from last month's stock to the new container.
+
 5. Once completed, cover with 2 layers of parafilm and mark the date on top using a post it note.
+
 6. Enter the frond number and date onto "Duckweed Stock Culture Maintenance".

@@ -67,9 +67,13 @@ If the growth medium looks cloudy and there's a significant amount of debris at 
 Roughly every two weeks (depending on the health of the population), dead duckweed will need to be removed to avoid the growth of mold and to clear space for growing duckweed.
 
 1.  Setup the laminar flow room outlined in the Experimental Setup procedure.
+
 2.  Get a petri dish of water (doesn't have to be sterilized) to use to discard removed duckweed. This is optional but it beats scrapping small dead plants onto a dry paper towel.
+
 3.  With the titanium loop, pick out any dead duckweed fronds. Dead fronds are typically yellow/white, and not attached to any parent duckweed. The titanium loop should be sterilized between each transfer.
+
 4.  When finished, replace the Parafilm cover for the population container.
+
 5.  Duckweed should be happy now!
 
 ### Creating new stock population
@@ -77,9 +81,14 @@ Roughly every two weeks (depending on the health of the population), dead duckwe
 Once every month we need to create a new stock population. This is to ensure we have a continuous supply of healthy duckweed.
 
 1. Setup the laminar flow room as outlined in the experimental setup procedure.
+
 2. Throw out oldest stock population. Rinse the utilized beaker and set aside for autoclaving.
+
 3. Using a new autoclaved beaker, add 100ml of hoglands solution.
+
 4. Sterilizing frequently, add 30 fronds from last month's stock to the new container.
+
 5. Once completed, cover with 2 layers of parafilm and mark the date on top using a post it note.
+
 6. Enter the frond number and date onto "Duckweed Stock Culture Maintenance".
 

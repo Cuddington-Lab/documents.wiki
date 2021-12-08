@@ -28,5 +28,5 @@ Link to access training: https://uwaterloo.ca/accessibility/accessibility-traini
 
 6. *B1 290 greenhouse (submit to Scott - [sliddyco@uwaterloo.ca](mailto:sliddyco@uwaterloo.ca))*
 
-    Link to access forms: https://drive.google.com/drive/folders/1pOb5vvewamX2NBUAjYhfmXWqa57g3aVA?usp=sharing 
+Link to access forms: https://drive.google.com/drive/folders/1pOb5vvewamX2NBUAjYhfmXWqa57g3aVA?usp=sharing 
 

@@ -9,9 +9,8 @@
 4. *Workplace Violence Awareness (SO1081)*
  Link to access training: https://uwaterloo.ca/safety-office/training#Employees 
 
-5. *Accessibility*
-
-   Training Link to access training: https://uwaterloo.ca/accessibility/accessibility-training 
+5. *Accessibility Training*
+ Link to access training: https://uwaterloo.ca/accessibility/accessibility-training 
 
 **After completed, send a PDF copy of Workday records (Learning tab) to Kim**
 

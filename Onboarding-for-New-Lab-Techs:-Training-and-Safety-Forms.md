@@ -14,7 +14,7 @@ Link to access training: https://uwaterloo.ca/safety-office/training#Employees
  
 Link to access training: https://uwaterloo.ca/accessibility/accessibility-training 
 
-**After completed, send a PDF copy of Workday records (Learning tab) to Kim**
+**After completed, send a PDF copy of Workday records (Learning tab) to Kim; if Workday is not yet showing this information, you can send a screenshot of Learn that shows course completion information**
 
 **Forms:**
 

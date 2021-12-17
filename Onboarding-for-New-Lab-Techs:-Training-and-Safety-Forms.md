@@ -30,4 +30,4 @@ Link to access training: https://uwaterloo.ca/accessibility/accessibility-traini
 
 Link to access forms: https://drive.google.com/drive/folders/1pOb5vvewamX2NBUAjYhfmXWqa57g3aVA?usp=sharing 
 
--> 2 pending points: some forms don’t have any space left for signatures; link to access forms is accessible to anyone with link
+-> 1 pending point: link to access forms is accessible to anyone with link

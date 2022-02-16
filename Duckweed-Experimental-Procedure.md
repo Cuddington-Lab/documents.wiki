@@ -77,7 +77,7 @@ If the growth medium looks cloudy and there's a significant amount of debris at 
 
 7.  Duckweed should be happy now!
 
-###  Removing Dead Duckweed
+###  Removing Dead and Excess Duckweed
 
 Roughly every two weeks (depending on the health of the population), dead duckweed will need to be removed to avoid the growth of mold and to clear space for growing duckweed.
 
@@ -87,9 +87,11 @@ Roughly every two weeks (depending on the health of the population), dead duckwe
 
 3.  With the titanium loop, pick out any dead duckweed fronds. Dead fronds are typically yellow/white, and not attached to any parent duckweed. The titanium loop should be sterilized between each transfer.
 
-4.  When finished, replace the Parafilm cover for the population container.
+4. If source cultures are crowded (with duckweeds occupying the entire beaker), remove living fronds so that duckweeds end up occupying about 2/3 of the area. The titanium loop should be sterilized between each transfer.
 
-5.  Duckweed should be happy now!
+5.  When finished, replace the Parafilm cover for the population container.
+
+6.  Duckweed should be happy now!
 
 ### Creating new stock population
 

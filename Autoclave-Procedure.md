@@ -14,3 +14,5 @@ Every week the jars and beakers used for the [Duckweed Experiment](https://githu
 
 7. Place the jars in the laminar flow room. DO NOT OPEN jars until experiment starts. 
 
+Note: empty the condensation bottle (which is on the left side of the autoclave) after you finished the autoclave in B1-376 before you leave, otherwise the water will overflow. 
+

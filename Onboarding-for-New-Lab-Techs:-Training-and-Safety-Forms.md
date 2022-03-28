@@ -14,13 +14,13 @@ Link to access training: https://uwaterloo.ca/safety-office/training#Employees
  
 Link to access training: https://uwaterloo.ca/accessibility/accessibility-training 
 
-**After completed, send a PDF copy of Workday records (Learning tab) to Kim; if Workday is not yet showing this information, you can send a screenshot of Learn that shows course completion information**
+**After completed, please send a PDF copy of Workday records (Learning tab) to the lab tech lead; if Workday is not yet showing this information, you can send a screenshot of Learn that shows course completion information**
 
 **Forms:**
 
-1. *Working alone (submit to Kim)*
+1. *Working alone (submit to lab tech lead)*
 
-2. *Lab safety sheet (submit to Kim)*
+2. *Lab safety sheet (submit to lab tech lead)*
 
 3. *MBCF user agreement (submit to Terence - [t23tang@uwaterloo.ca](mailto:t23tang@uwaterloo.ca))*
 

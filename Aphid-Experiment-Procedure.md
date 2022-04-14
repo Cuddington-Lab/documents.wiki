@@ -62,3 +62,4 @@
     -   Excel file should open with data
 
         -   Confirm that temperature data was recorded
+       

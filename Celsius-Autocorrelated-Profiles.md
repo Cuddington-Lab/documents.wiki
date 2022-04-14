@@ -10,7 +10,7 @@
 
 4.  Select all and run the code
 
-    - Continue running code until target autocorrelations are met (exactly 0.95, and as close to 0 and 0.60 as possible)
+    - Continue running code until target autocorrelations are met (exactly 0.95, 0.95rev and 0 and as close to 0.60 as possible)
 
 5.  In files, locate the .csv file: temps_mean\_**meantemp**sd_25, where **meantemp** is whatever mean temperature you programmed in R and open with Excel
 

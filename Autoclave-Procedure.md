@@ -1,6 +1,6 @@
-Every week the jars and beakers used for the [Duckweed Experiment](https://github.com/Cuddington-Lab/documents/wiki/Duckweed-Experimental-Procedure#duckweed-experimental-procedure) need to be autoclaved. Due to the amount of items we have, we usually tie in with someone autoclaving at the same time. To prepare for autoclave:
+Every week the jars and beakers used for the [Duckweed Experiment](https://github.com/Cuddington-Lab/documents/wiki/Duckweed-Experimental-Procedure#duckweed-experimental-procedure) need to be autoclaved. To prepare for autoclave:
 
-1. Apply autoclave tape to all of the jars (on the caps). For beakers, cover with aluminum foil and then apply tape.
+1. Jars should be loosely capped. Apply autoclave tape to all of the jars. For beakers, cover with aluminum foil and then apply tape.
 
 2. Open outlook calendar, you should see an "Add Calendar" button on the left side, then you can choose "Add from Directory" and search for SCI BIO-B2-354.
 
@@ -26,5 +26,4 @@ Every week the jars and beakers used for the [Duckweed Experiment](https://githu
 
 13. Carry tray back to lab once it is cool enough to handle. Don't remove the jar caps or tin foil off the beakers (this ensures the inside remains sterile). Note: the autoclave tape will have black stripes, indicating the marked material has been autoclaved
 
-Note: empty the condensation bottle (which is on the left side of the autoclave) after you finished the autoclave in B1-376 before you leave, otherwise the water will overflow. 
-
+Note if autoclaving in B1-376: empty the condensation bottle (which is on the left side of the autoclave) after you finished the autoclave in B1-376 before you leave, otherwise the water will overflow. 

@@ -21,6 +21,7 @@ In order for research to be fun and productive, we need rules of conduct and pra
 3. If you are receiving a salary, human resesources will need information. Follow the procedures here:
 4. If you are just starting as a graduate student, you will need to to various things such as get a UWaterloo ID card, attend TA training etc. Please see the information here:
 5. The lab archives conversations on our slack channel CuddingtonLab. If you have not already been added, please email the PI. 
+6. You will need a github account and an email address. Currently the lab calendar is housed on google, so a gmail account may be useful.
 
 ## What we research
 
@@ -32,3 +33,13 @@ The lab should be a safe place for all good researchers, regardless of age, ethn
 Similarly, every member of the lab, regardless of identity, is entitled to a safe space in which to conduct research. Therefore all aspects of lab practice, procedures and policies can be questioned, and should be revised when they are found to negatively impact the inclusive and safe environment we are endeavouring to create.
 
 Question everything, and respect everyone.
+
+### Open Science
+
+### Authorship and timely publication
+
+### Funding
+
+### Role expectations
+
+### Working Hours,Vacation,Integration at the University,and Unexpected Events

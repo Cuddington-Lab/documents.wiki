@@ -53,13 +53,13 @@ Question everything, and respect everyone.
 
 
 ### Overarching questions
-Our research as two major themes: 
+Our research has two major themes: 
 
 1. when are non-equilibrium dynamics important for understanding and managing ecological systems, and 
 
 2. how does the tendency of organisms to modify their physical environment alter our understanding of these dynamics. 
 
-These are BIG topics which guide our research on more constrained or applied questions such as a) what is the impact of temperature variation, autocorrelation or other patterning on population dynamics, b) how do far from equilibrium age structures modify the expected impact of invasive species, or c) . As a sideline, we also consider questions in philosophy of s
+These are BIG topics which guide our research on more constrained or applied questions such as a) what is the impact of temperature variation, autocorrelation or other patterning on population dynamics? b) how do far from equilibrium age structures modify the expected impact of invasive species? or c) when do engineering predators benefit their prey? As a sideline, we also consider questions in philosophy of science such as: what is simplicity and how does it relate to model selection in biology?
 
 ### Methods
 Our lab uses quantitative methods study study ecological phenomena. We employ and develop mathematical, computational and statistical techniques, and so the primary objective for lab members is to develop expertise in at least one of these areas. While we certainly do complete experiments, this is not our primary focus, and frequently projects will be entirely theoretical, will use pre-existing data, or will involve capturing big data from various sources.

@@ -23,7 +23,7 @@ In order for research to be fun and productive, we need rules of conduct and pra
 5. The lab archives conversations on our slack channel CuddingtonLab. If you have not already been added, please email the PI. 
 6. You will need a github account and an email address. Currently the lab calendar is housed on google, so a gmail account may be useful.
 
-## What we research
+
 
 ## How we do research
 
@@ -34,7 +34,11 @@ Similarly, every member of the lab, regardless of identity, is entitled to a saf
 
 Question everything, and respect everyone.
 
-### Open Science
+### Health and Safety
+
+### Open Science and Reproducibility
+
+### Community outreach
 
 ### Authorship and timely publication
 
@@ -43,3 +47,29 @@ Question everything, and respect everyone.
 ### Role expectations
 
 ### Working Hours,Vacation,Integration at the University,and Unexpected Events
+
+
+## What we research
+
+
+### Overarching questions
+Our research as two major themes: 
+
+1. when are non-equilibrium dynamics important for understanding and managing ecological systems, and 
+
+2. how does the tendency of organisms to modify their physical environment alter our understanding of these dynamics. 
+
+These are BIG topics which guide our research on more constrained or applied questions such as a) what is the impact of temperature variation, autocorrelation or other patterning on population dynamics, b) how do far from equilibrium age structures modify the expected impact of invasive species, or c) . As a sideline, we also consider questions in philosophy of s
+
+### Methods
+Our lab uses quantitative methods study study ecological phenomena. We employ and develop mathematical, computational and statistical techniques, and so the primary objective for lab members is to develop expertise in at least one of these areas. While we certainly do complete experiments, this is not our primary focus, and frequently projects will be entirely theoretical, will use pre-existing data, or will involve capturing big data from various sources.
+
+There are many published training materials available to help with the acquisition of quantitative skills, and the undergrad courses BIOL 457 Community Ecology, BIOL 458 Quantitative Ecology, and BIOL 367 Mathematical Methods in Biology offer a fair amount of this training. In house, we have a culture of directly instructing both our lab members, the department, and others through open educational resources (see [https://www.quantitative-biology.ca/](https://www.quantitative-biology.ca/))
+
+
+### Foundational readings
+To learn more about the big picture of our lab research the following readings may be useful
+
+### Previously developed methods and code
+
+### Previously collected data

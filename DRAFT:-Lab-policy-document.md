@@ -75,6 +75,9 @@ There are many published training materials available to help with the acquisiti
 ### Foundational readings
 To learn more about the big picture of our lab research the following readings may be useful
 
+Ten simple rules for tackling your first mathematical models: A guide for graduate students by graduate students
+An Empiricist’s Guide to Using Ecological Theory
+
 ### Previously developed methods and code
 
 ### Previously collected data

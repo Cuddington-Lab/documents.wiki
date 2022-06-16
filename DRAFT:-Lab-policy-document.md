@@ -1,9 +1,13 @@
 # Cuddington Lab Policy
 
 PI: Kim Cuddington
+
 Department of Biology, University of Waterloo, Waterloo, ON 
+
 [https://www.ecotheory.ca](https://www.ecotheory.ca)
+
 Version 0, June 2022
+
 (Update by Kim Cuddington)
 
 This document is being created using Silan, M., Bellemin, R., Dujols, O., Sparacio, A., Adetula, A., & IJzerman, H. (2021). CO-RE Lab Lab Philosophy v5. Retrieved from [https://doi.org/10.31234/osf.io/6jmhe](https://doi.org/10.31234/osf.io/6jmhe) as a reference

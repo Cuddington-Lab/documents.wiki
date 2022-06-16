@@ -38,6 +38,9 @@ Question everything, and respect everyone.
 
 ### Conflict resolution
 
+### Professional conduct
+No sleeping in the lab or making kraft dinner on the bunsen burner
+
 ### Open Science and Reproducibility
 
 ### Lab routine

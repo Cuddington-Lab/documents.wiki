@@ -15,9 +15,12 @@ This document is being created using Silan, M., Bellemin, R., Dujols, O., Sparac
 ## Preamble
 In order for research to be fun and productive, we need rules of conduct and practice to ensure inclusivity, fair dealing and collegiality. At the same time, research is hard work, and therefore those that do not work, disrupt work, falsisfy work, or even attempt to take credit for the work of others, have no place in this space. This document is a set of guidelines to make research happen in the best way possible.
 
-## First things
+## First things (could be a redirect to a new doc)
 1. If you are brand new to the lab, one of the first things to do is to read this document and make a list of questions. We will attempt to answer these during our next lab meeting, or during a one on one orientation.
-2. There are forms and training that need to be completed before you can work in the lab. Please see the list here: 
+2. There are forms and training related to safety and funding that need to be completed before you can work in the lab. Please see the list here: https://github.com/Cuddington-Lab/documents/wiki/Onboarding-for-New-Lab-Techs:-Training-and-Safety-Forms
+3. If you are receiving a salary, human resesources will need information. Follow the procedures here:
+4. If you are just starting as a graduate student, you will need to to various things such as get a UWaterloo ID card, attend TA training etc. Please see the information here:
+5. The lab archives conversations on our slack channel CuddingtonLab. If you have not already been added, please email the PI. 
 
 ## What we research
 

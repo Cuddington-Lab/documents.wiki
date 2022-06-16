@@ -36,6 +36,8 @@ Question everything, and respect everyone.
 
 ### Health and Safety
 
+### Conflict resolution
+
 ### Open Science and Reproducibility
 
 ### Lab routine

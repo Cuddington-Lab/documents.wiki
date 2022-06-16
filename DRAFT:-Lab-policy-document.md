@@ -38,6 +38,11 @@ Question everything, and respect everyone.
 
 ### Open Science and Reproducibility
 
+### Lab routine
+Weekly checkin
+Quantitative skills
+Inclusivity training
+
 ### Community outreach
 
 ### Authorship and timely publication

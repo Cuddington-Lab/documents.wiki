@@ -40,7 +40,9 @@ Question everything, and respect everyone.
 
 ### Lab routine
 Weekly checkin
+
 Quantitative skills
+
 Inclusivity training
 
 ### Community outreach

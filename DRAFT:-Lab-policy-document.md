@@ -20,7 +20,7 @@ In order for research to be fun and productive, we need rules of conduct and pra
 2. There are forms and training related to safety and funding that need to be completed before you can work in the lab. Please see the list here: https://github.com/Cuddington-Lab/documents/wiki/Onboarding-for-New-Lab-Techs:-Training-and-Safety-Forms
 3. If you are receiving a salary, human resesources will need information. Follow the procedures here:
 4. If you are just starting as a graduate student, you will need to to various things such as get a UWaterloo ID card, attend TA training etc. Please see the information here: [https://uwaterloo.ca/chemistry/graduate-students/checklist-new-graduate-students](https://uwaterloo.ca/chemistry/graduate-students/checklist-new-graduate-students). Biology specific academic information is here [https://uwaterloo.ca/biology/graduate-studies/biology-graduate-handbook](https://uwaterloo.ca/biology/graduate-studies/biology-graduate-handbook)
-5. The lab archives conversations on our slack channel CuddingtonLab. If you have not already been added, please email the PI. 
+5. The lab archives conversations on our slack channel[cuddingtonlab.slack.com](cuddingtonlab.slack.com/). If you have not already been added, please email the PI. 
 6. You will need a github account and an email address. Currently the lab calendar is housed on google, so a gmail account may be useful.
 
 

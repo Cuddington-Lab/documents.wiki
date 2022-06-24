@@ -18,10 +18,10 @@ In order for research to be fun and productive, we need rules of conduct and pra
 ## First things (could be a redirect to a new doc)
 1. If you are brand new to the lab, one of the first things to do is to read this document and make a list of questions. We will attempt to answer these during our introductory lab meeting at the beginning of each semester. There, you will meet everyone, and learn about their research as well. 
 2. There are forms and training related to safety and funding that need to be completed before you can work in the lab. Please see the list here: https://github.com/Cuddington-Lab/documents/wiki/Onboarding-for-New-Lab-Techs:-Training-and-Safety-Forms
-3. If you are receiving a salary, human resources will need information. Follow the procedures here: [ADD LINK: Savannah?]
+3. If you are receiving a salary, human resources will need information. Follow the procedures here: [https://isc.uw.edu/wp-content/uploads/2017/06/Edit-Accu-Time-Entry-Quick-Guide.pdf]
 4. If you are just starting as a graduate student, you will need to to various things such as get a UWaterloo ID card, attend TA training etc. Please see the information here: [https://uwaterloo.ca/chemistry/graduate-students/checklist-new-graduate-students](https://uwaterloo.ca/chemistry/graduate-students/checklist-new-graduate-students). Biology specific academic information is here [https://uwaterloo.ca/biology/graduate-studies/biology-graduate-handbook](https://uwaterloo.ca/biology/graduate-studies/biology-graduate-handbook)
 5. The lab archives conversations on our slack channel [cuddingtonlab.slack.com](cuddingtonlab.slack.com/). If you have not already been added, please email the PI. 
-6. You will need a github account [ADD LINK: Jose?] and an email address. Currently the lab calendar is housed on google, so a gmail account may be useful. Set up instructions here:[https://support.google.com/mail/answer/56256?hl=en](https://support.google.com/mail/answer/56256?hl=en)
+6. You will need a github account [http://www.quantitative-biology.ca/git-and-github.html#install-the-git-application-on-your-machine] and an email address. Currently the lab calendar is housed on google, so a gmail account may be useful. Set up instructions here:[https://support.google.com/mail/answer/56256?hl=en](https://support.google.com/mail/answer/56256?hl=en)
 
 
 

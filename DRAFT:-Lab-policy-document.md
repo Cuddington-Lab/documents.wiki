@@ -35,6 +35,19 @@ Similarly, every member of the lab, regardless of identity, is entitled to a saf
 Question everything, and respect everyone.
 
 ### Health and Safety
+1. 1. In case of injury. Location of first aid kit
+1. hazardous material spill
+1. broken glass
+1. 2. Safety training requirements: Please see the list here: https://github.com/Cuddington-Lab/documents/wiki/Onboarding-for-New-Lab-Techs:-Training-and-Safety-Forms
+1. 3. Contact numbers:
+> * Police
+> * First aiders in department
+>* Fire deputy
+> *Mental health issues
+> *Workplace violence
+1. working with biological hazards (e.g. invasive species, giant hogweed)
+
+
 
 ### Conflict resolution
 

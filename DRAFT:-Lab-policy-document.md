@@ -43,9 +43,9 @@ Question everything, and respect everyone.
 1. Contact numbers:
 > * Police
 > * First aiders in department
->* Fire deputy
-> *Mental health issues
-> *Workplace violence
+> * Fire deputy
+> * Mental health issues
+> * Workplace violence
 
 
 

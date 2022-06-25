@@ -56,14 +56,22 @@ Question everything, and respect everyone.
 ### Professional conduct
 No sleeping in the lab or making kraft dinner on the bunsen burner
 
+### Money stuff other than salary
+
+Purchases
+
+Travel
+
 ### Open Science and Reproducibility
 
-### Lab routine
+### Lab routine and procedures
 Weekly checkin
 
 Quantitative skills
 
 Inclusivity training
+
+
 
 ### Community outreach
 

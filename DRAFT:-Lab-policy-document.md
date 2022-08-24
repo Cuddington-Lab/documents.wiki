@@ -60,8 +60,7 @@ No sleeping in the lab or making kraft dinner on the bunsen burner
 
 Purchases
 
-Travel
-Refer to this guideline for research-related travel expenses [https://www.quantitative-biology.ca/](https://www.quantitative-biology.ca/)
+Travel: refer to this guideline for research-related travel expenses [https://uwaterloo.ca/research/sites/ca.research/files/uploads/files/research_travel_claims_-_student_cheat_sheet_v5.pdf](https://uwaterloo.ca/research/sites/ca.research/files/uploads/files/research_travel_claims_-_student_cheat_sheet_v5.pdf)
 
 ### Open Science and Reproducibility
 

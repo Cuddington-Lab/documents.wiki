@@ -56,6 +56,9 @@ Question everything, and respect everyone.
 ### Professional conduct
 No sleeping in the lab or making kraft dinner on the bunsen burner
 
+### Salary
+The estimates for graduate student funding can be found here: [https://uwaterloo.ca/biology/graduate-studies/biology-graduate-handbook/financial-support](https://uwaterloo.ca/biology/graduate-studies/biology-graduate-handbook/financial-support)
+
 ### Money stuff other than salary
 
 Purchases

@@ -61,6 +61,7 @@ No sleeping in the lab or making kraft dinner on the bunsen burner
 Purchases
 
 Travel
+Refer to this guideline for research-related travel expenses [https://www.quantitative-biology.ca/](https://www.quantitative-biology.ca/)
 
 ### Open Science and Reproducibility
 
@@ -78,10 +79,10 @@ Inclusivity training
 ### Authorship and timely publication
 
 ### Funding
-
+               
 ### Role expectations
 
-### Working Hours,Vacation,Integration at the University,and Unexpected Events
+### Working Hours, Vacation, Integration at the University, and Unexpected Events
 
 
 ## What we research

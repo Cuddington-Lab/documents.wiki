@@ -68,7 +68,10 @@ Travel: refer to this guideline for research-related travel expenses [https://uw
 ### Open Science and Reproducibility
 
 ### Lab routine and procedures
-Weekly checkin
+**Weekly lab meeting**
+The entire lab will get together once a week. The meeting is mandatory for most, other than those who have identified an ongoing scheduling conflict that we cannot resolve. Mandatory means that if you will be absent, you must let me know as far in advance as possible. Cancelling at the last minute because you have an exam to study for, as an example, is not best practice.
+
+At the meeting each lab member will provide a lightening quick update of what they are doing and what they may need help with. Following this, we will move on to the main task for the meeting. Frequently, this task will be providing comments and other feedback on research, draft documents and talks. Your participation may require advance preparation. For example, if a lab member is seeking feedback on a draft chapter for their thesis, you need to read that document before the meeting. Of course, the member seeking feedback must supply the document in a timely manner! As a rule, 5 business days in advance of the lab meeting is an appropriate time space for lab members to have access to needed materials. 
 
 Quantitative skills
 

@@ -72,6 +72,14 @@ Travel: refer to this guideline for research-related travel expenses [https://uw
 
 ### Working Hours, Vacation, Integration at the University, and Unexpected Events
 
+**Vacation and unexpected events**
+
+Please let your supervisor know if you will be absent from work. For example, if you are teaching and fall ill, you must contact your immediate teaching assistant supervisor so they can arrange a replacement to cover your teaching duties. Similarly, if you are ill or have a family emergency please let your research supervisor know immediately so that they can arrange to have your lab duties covered. 
+
+Full-time workers are entitled to two weeks vacation every year in addition to statutory holidays. Please make arrangements with your research supervisor PRIOR to leaving for vacation so cover can be arranged for your lab duties, and also, your supervisor does not begin to wonder if she should be notifying the police (this has actually happened....).
+
+Please note that when the university is officially closed (statutory holidays and Christmas week) you are still responsible for ensuring that any laboratory organisms under your authority are well-cared for. We often share these duties so that no one has to work many days during Christmas week, for example. Please also note that the university is NOT closed during reading weeks, and it is expected that lab work will proceed as usual during this time. 
+
 **Graduate students**
 
 There is a difference between undergraduate work and graduate work. As a graduate student, unless you are self-supporting, you are a full-time employee of the university. Therefore, you need to work regular hours, interact with your colleagues, notify your supervisor if you are ill or have a family emergency and cannot work, and ask your supervisor before scheduling a vacation.
@@ -79,12 +87,7 @@ There is a difference between undergraduate work and graduate work. As a graduat
 As a graduate student you have several roles, and several people to who you are accountable. Your research supervisor needs to know how you are spending your time, and especially, if there are conflicts arising between teaching and research duties. Your teaching duties should not exceed an average of 10 hrs per week. In addition, you may be taking courses. An average course would take about 10 hrs per week. The remainder of your time should be devoted to your research and lab duties. That is, a minimum of 20 hrs per week if you are both teaching and taking one course.
 
 
-**Vacation and unexpected events**
-Please let your supervisory know if you will be absent from work. For example, if you are teaching and fall ill, you must contact your immediate teaching assistant supervisor so they can arrange a replacement to cover your teaching duties. Similarly, if you are ill or have a family emergency please let your research supervisor know immediately so that they can arrange to have your lab duties covered. 
-
-You are entitled to two weeks vacation every year in addition to statutory holidays. Please make arrangements with your research supervisor PRIOR to leaving for vacation so cover can be arranged for your lab duties, and also, your supervisor does not begin to wonder if she should be notifying the police (this has actually happened....).
-
-Please note that when the university is officially closed (statutory holidays and Christmas week) you are still responsible for ensuring that any laboratory organisms under your authority are well-cared for. We often share these duties so that no one has to work many days during Christmas week, for example. Please also not that the university is NOT closed during reading weeks, and it is expected that lab work will proceed as usual during this time.  
+ 
 
 ### Lab routine and procedures
 **Weekly lab meeting**

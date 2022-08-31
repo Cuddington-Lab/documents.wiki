@@ -65,10 +65,30 @@ Purchases
 
 Travel: refer to this guideline for research-related travel expenses [https://uwaterloo.ca/research/sites/ca.research/files/uploads/files/research_travel_claims_-_student_cheat_sheet_v5.pdf](https://uwaterloo.ca/research/sites/ca.research/files/uploads/files/research_travel_claims_-_student_cheat_sheet_v5.pdf)
 
-### Open Science and Reproducibility
+
+### Funding
+               
+
+
+### Working Hours, Vacation, Integration at the University, and Unexpected Events
+
+**Graduate students**
+
+There is a difference between undergraduate work and graduate work. As a graduate student, unless you are self-supporting, you are a full-time employee of the university. Therefore, you need to work regular hours, interact with your colleagues, notify your supervisor if you are ill or have a family emergency and cannot work, and ask your supervisor before scheduling a vacation.
+
+As a graduate student you have several roles, and several people to who you are accountable. Your research supervisor needs to know how you are spending your time, and especially, if there are conflicts arising between teaching and research duties. Your teaching duties should not exceed an average of 10 hrs per week. In addition, you may be taking courses. An average course would take about 10 hrs per week. The remainder of your time should be devoted to your research and lab duties. That is, a minimum of 20 hrs per week if you are both teaching and taking one course.
+
+
+**Vacation and unexpected events**
+Please let your supervisory know if you will be absent from work. For example, if you are teaching and fall ill, you must contact your immediate teaching assistant supervisor so they can arrange a replacement to cover your teaching duties. Similarly, if you are ill or have a family emergency please let your research supervisor know immediately so that they can arrange to have your lab duties covered. 
+
+You are entitled to two weeks vacation every year in addition to statutory holidays. Please make arrangements with your research supervisor PRIOR to leaving for vacation so cover can be arranged for your lab duties, and also, your supervisor does not begin to wonder if she should be notifying the police (this has actually happened....).
+
+Please note that when the university is officially closed (statutory holidays and Christmas week) you are still responsible for ensuring that any laboratory organisms under your authority are well-cared for. We often share these duties so that no one has to work many days during Christmas week, for example. Please also not that the university is NOT closed during reading weeks, and it is expected that lab work will proceed as usual during this time.  
 
 ### Lab routine and procedures
 **Weekly lab meeting**
+
 The entire lab will get together once a week. The meeting is mandatory for most, other than those who have identified an ongoing scheduling conflict that we cannot resolve. Mandatory means that if you will be absent, you must let me know as far in advance as possible. Cancelling at the last minute because you have an exam to study for, as an example, is not best practice.
 
 At the meeting each lab member will provide a lightening quick update of what they are doing and what they may need help with. Following this, we will move on to the main task for the meeting. Frequently, this task will be providing comments and other feedback on research, draft documents and talks. Your participation may require advance preparation. For example, if a lab member is seeking feedback on a draft chapter for their thesis, you need to read that document before the meeting. Of course, the member seeking feedback must supply the document in a timely manner! As a rule, 5 business days in advance of the lab meeting is an appropriate time space for lab members to have access to needed materials. 
@@ -78,16 +98,13 @@ Quantitative skills
 Inclusivity training
 
 
+### Role expectations
 
 ### Community outreach
 
 ### Authorship and timely publication
 
-### Funding
-               
-### Role expectations
-
-### Working Hours, Vacation, Integration at the University, and Unexpected Events
+### Open Science and Reproducibility
 
 
 ## What we research

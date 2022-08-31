@@ -63,8 +63,16 @@ The estimates for graduate student funding can be found here: [https://uwaterloo
 
 Purchases
 
-Travel: refer to this guideline for research-related travel expenses [https://uwaterloo.ca/research/sites/ca.research/files/uploads/files/research_travel_claims_-_student_cheat_sheet_v5.pdf](https://uwaterloo.ca/research/sites/ca.research/files/uploads/files/research_travel_claims_-_student_cheat_sheet_v5.pdf)
+Travel
+Before travelling:
+Here you find information on how to apply to the GSCA (Graduate Studies Conference Assistantship): [https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/current-students/funding-conferences-and-international-experiences/graduate-studies-conference-assistantship] (https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/current-students/funding-conferences-and-international-experiences/graduate-studies-conference-assistantship)
 
+After travelling:
+Refer to this guideline for research-related travel expenses:[https://uwaterloo.ca/research/sites/ca.research/files/uploads/files/research_travel_claims_-_student_cheat_sheet_v5.pdf](https://uwaterloo.ca/research/sites/ca.research/files/uploads/files/research_travel_claims_-_student_cheat_sheet_v5.pdf)
+
+If you have been approved to receive GSCA funding, you can follow the instructions outlined here [https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/current-students/funding-conferences-and-international-experiences/graduate-studies-conference-assistantship#reimbursement] (https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/current-students/funding-conferences-and-international-experiences/graduate-studies-conference-assistantship#reimbursement). April Wettig (awettig@uwaterloo.ca) is the person to contact to provide you with a breakdown of obtained funding or in case you have questions. Receipts and forms should then be submitted to Jenn Nowack (jrnowack@uwaterloo.ca).
+
+If no GSCA funding was received, reimbursements are done via Concur system. Cash advance requests are also done through Concur. Please refer to Jenn Nowack (jrnowack@uwaterloo.ca) to get set up and for other questions.
 
 ### Funding
                

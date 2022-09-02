@@ -4,6 +4,7 @@ Every week the jars and beakers used for the [Duckweed Experiment](https://githu
 1. Open outlook calendar, you should see an "Add Calendar" button on the left side, then you can choose "Add from Directory" and search for SCI BIO-B2-354.
 2. Once added, you can see the times and people that have booked the autoclave. 
 3. Find an open time slot that you or another lab tech will be present for. The time slot must be 1 hour long (our cycle is actually 65 minutes + some warmup and cooldown time, so try not to squeeze it in right before someone else's booking).
+4. Book the time slot, following the instructions in the pdf you should have been sent somewhere. The short version: In 'Subject', enter your name, PI's name; equipment name, cycle #. Invite the room (SCI BIO-B2-354) as an attendee. Input the room as the location as well.
 
 ## Running the autoclave:
 1. Prepare items for autoclave. Jars should be loosely capped, with a strip of autoclave tape applied on the cap. Beakers should be loosely covered with aluminium foil, with a strip of autoclave tape applied to the foil. Metal utensils such as tweezers and scoops can be wrapped in aluminium foil, again with a strip of autoclave tape. Write "B2-241" on each strip of tape. 

@@ -41,12 +41,12 @@ Question everything, and respect everyone.
 1. Safety training requirements: Please see the list here: https://github.com/Cuddington-Lab/documents/wiki/Onboarding-for-New-Lab-Techs:-Training-and-Safety-Forms
 1. working with biological hazards (e.g. invasive species, giant hogweed)
 1. Contact numbers:
-> * Police
+> * Police: Ext. 22222 or 519-888-4911
 > * First aiders in department
 > * Fire deputy
 > * Mental health issues
 > * Workplace violence
-> * Maintenance and repairs
+> * Plant Operations (Maintenance and repairs): Ext. 43793 or 519-888-4813, or email pltops.maintenance@uwaterloo.ca
 
 
 

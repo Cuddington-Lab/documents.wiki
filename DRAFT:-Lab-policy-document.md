@@ -23,6 +23,32 @@ In order for research to be fun and productive, we need rules of conduct and pra
 5. The lab archives conversations on our slack channel [cuddingtonlab.slack.com](cuddingtonlab.slack.com/). If you have not already been added, please email the PI. 
 6. You will need a github account [http://www.quantitative-biology.ca/git-and-github.html#install-the-git-application-on-your-machine](http://www.quantitative-biology.ca/git-and-github.html#install-the-git-application-on-your-machine) and an email address. Currently the lab calendar is housed on google, so a gmail account may be useful. Set up instructions here:[https://support.google.com/mail/answer/56256?hl=en](https://support.google.com/mail/answer/56256?hl=en)
 
+## Details about money 
+
+### Salary
+The estimates for graduate student funding can be found here: [https://uwaterloo.ca/biology/graduate-studies/biology-graduate-handbook/financial-support](https://uwaterloo.ca/biology/graduate-studies/biology-graduate-handbook/financial-support)
+
+### Money stuff other than salary
+
+####Purchases
+
+####Travel
+
+**Before travelling:**
+
+Here you find information on how to apply to the GSCA (Graduate Studies Conference Assistantship): 
+[https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/current-students/funding-conferences-and-international-experiences/graduate-studies-conference-assistantship](https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/current-students/funding-conferences-and-international-experiences/graduate-studies-conference-assistantship)
+
+**After travelling:**
+
+Refer to this guideline for research-related travel expenses: [https://uwaterloo.ca/research/sites/ca.research/files/uploads/files/research_travel_claims_-_student_cheat_sheet_v5.pdf](https://uwaterloo.ca/research/sites/ca.research/files/uploads/files/research_travel_claims_-_student_cheat_sheet_v5.pdf)
+
+If you have been approved to receive GSCA funding, you can follow the instructions outlined here: [https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/current-students/funding-conferences-and-international-experiences/graduate-studies-conference-assistantship#reimbursement](https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/current-students/funding-conferences-and-international-experiences/graduate-studies-conference-assistantship#reimbursement). April Wettig (awettig@uwaterloo.ca) is the person to contact for a breakdown of obtained funding or in case you have questions. Receipts and back-up documentation should be all saved in a single pdf, and the Excel claim form should be also saved as pdf. Both files are then be submitted to Jenn Nowack (jrnowack@uwaterloo.ca).
+
+If no GSCA funding was received, reimbursements are done via Concur system. Cash advance requests are also done through Concur. Please refer to Jenn Nowack (jrnowack@uwaterloo.ca) to get set up and for other questions.
+
+### Funding
+               
 
 
 ## How we do research
@@ -56,30 +82,6 @@ Question everything, and respect everyone.
 ### Professional conduct
 No sleeping in the lab or making kraft dinner on the bunsen burner
 
-### Salary
-The estimates for graduate student funding can be found here: [https://uwaterloo.ca/biology/graduate-studies/biology-graduate-handbook/financial-support](https://uwaterloo.ca/biology/graduate-studies/biology-graduate-handbook/financial-support)
-
-### Money stuff other than salary
-
-Purchases
-
-Travel
-
-Before travelling:
-
-Here you find information on how to apply to the GSCA (Graduate Studies Conference Assistantship): 
-[https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/current-students/funding-conferences-and-international-experiences/graduate-studies-conference-assistantship](https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/current-students/funding-conferences-and-international-experiences/graduate-studies-conference-assistantship)
-
-After travelling:
-
-Refer to this guideline for research-related travel expenses: [https://uwaterloo.ca/research/sites/ca.research/files/uploads/files/research_travel_claims_-_student_cheat_sheet_v5.pdf](https://uwaterloo.ca/research/sites/ca.research/files/uploads/files/research_travel_claims_-_student_cheat_sheet_v5.pdf)
-
-If you have been approved to receive GSCA funding, you can follow the instructions outlined here: [https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/current-students/funding-conferences-and-international-experiences/graduate-studies-conference-assistantship#reimbursement](https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/current-students/funding-conferences-and-international-experiences/graduate-studies-conference-assistantship#reimbursement). April Wettig (awettig@uwaterloo.ca) is the person to contact for a breakdown of obtained funding or in case you have questions. Receipts and back-up documentation should be all saved in a single pdf, and the Excel claim form should be also saved as pdf. Both files are then be submitted to Jenn Nowack (jrnowack@uwaterloo.ca).
-
-If no GSCA funding was received, reimbursements are done via Concur system. Cash advance requests are also done through Concur. Please refer to Jenn Nowack (jrnowack@uwaterloo.ca) to get set up and for other questions.
-
-### Funding
-               
 
 
 ### Working Hours, Vacation, Integration at the University, and Unexpected Events
@@ -90,7 +92,7 @@ Please let your supervisor know if you will be absent from work. For example, if
 
 Full-time workers are entitled to two weeks vacation every year in addition to statutory holidays. Please make arrangements with your research supervisor PRIOR to leaving for vacation so cover can be arranged for your lab duties, and also, your supervisor does not begin to wonder if she should be notifying the police (this has actually happened....).
 
-Please note that when the university is officially closed (statutory holidays and Christmas week) you are still responsible for ensuring that any laboratory organisms under your authority are well-cared for. We often share these duties so that no one has to work many days during Christmas week, for example. Please also note that the university is NOT closed during reading weeks, and it is expected that lab work will proceed as usual during this time. 
+Please note that when the university is officially closed (statutory holidays and Christmas week) you are still responsible for ensuring that any laboratory organisms under your authority are well-cared for. We often share these duties so that no one has to work many days during Christmas week, for example. Please also note that the university is NOT closed during reading weeks, and it is expected that lab work will proceed as usual during this time, unless it is simple to schedule a break ([https://uwaterloo.ca/graduate-studies-academic-calendar/general-information-and-regulations/reading-week](https://uwaterloo.ca/graduate-studies-academic-calendar/general-information-and-regulations/reading-week)). 
 
 **Graduate students**
 

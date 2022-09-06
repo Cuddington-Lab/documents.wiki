@@ -1,4 +1,4 @@
-# Cuddington Lab Policy
+## Cuddington Lab Policy
 
 PI: Kim Cuddington
 
@@ -25,14 +25,20 @@ In order for research to be fun and productive, we need rules of conduct and pra
 
 ## Details about money 
 
-### Salary
+### Funding
+Unless you entirely funded by your own scholarship or research funds, you will be fully or partially paid out of a research grant or contract awarded to the lab PI. In addition, any research expenses or related travel will also come from these sources. These funding sources will restrict research topics and expenses, and will require forms and progress reports, so please check with your PI regarding these issues!!           
+
+### Grad student salary
 The estimates for graduate student funding can be found here: [https://uwaterloo.ca/biology/graduate-studies/biology-graduate-handbook/financial-support](https://uwaterloo.ca/biology/graduate-studies/biology-graduate-handbook/financial-support)
+
+### Undgrad student salary
+Causal employees are paid minimum wage or higher (depending on seniority), as well as 4% vacation pay. Pay for co-op students will depend on funding source.
 
 ### Money stuff other than salary
 
-####Purchases
+#### Purchases
 
-####Travel
+#### Travel
 
 **Before travelling:**
 
@@ -47,8 +53,7 @@ If you have been approved to receive GSCA funding, you can follow the instructio
 
 If no GSCA funding was received, reimbursements are done via Concur system. Cash advance requests are also done through Concur. Please refer to Jenn Nowack (jrnowack@uwaterloo.ca) to get set up and for other questions.
 
-### Funding
-               
+
 
 
 ## How we do research

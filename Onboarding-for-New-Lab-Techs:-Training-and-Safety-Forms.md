@@ -8,7 +8,7 @@
 
 4. *Workplace Violence Awareness (SO1081)*
 
-5. 
+5. *Chemical Waste Segregation (SO2070)*
  
 Link to access training: https://uwaterloo.ca/safety-office/training#Employees 
 

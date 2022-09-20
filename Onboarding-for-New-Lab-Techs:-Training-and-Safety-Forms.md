@@ -20,16 +20,8 @@ Link to access training: https://uwaterloo.ca/accessibility/accessibility-traini
 
 **Forms:**
 
-1. *Working alone (submit to lab tech lead)*
+1. *MBCF user agreement (submit to Dr. Andrew Doxey - [andrew.doxey@uwaterloo.ca](mailto:andrew.doxey@uwaterloo.ca))*
 
-2. *Lab safety sheet (submit to lab tech lead)*
-
-3. *MBCF user agreement (submit to Terence - [t23tang@uwaterloo.ca](mailto:t23tang@uwaterloo.ca))*
-
-5. *B2 354 autoclave room (submit to Terence - [t23tang@uwaterloo.ca](mailto:t23tang@uwaterloo.ca))*
-
-6. *B1 290 greenhouse (submit to Scott - [sliddyco@uwaterloo.ca](mailto:sliddyco@uwaterloo.ca))*
-
-7. *NSERC consent (submit to Kim - [kcudding@uwaterloo.ca](mailto:kcudding@uwaterloo.ca))*
+2. *NSERC consent (submit to Kim - [kcudding@uwaterloo.ca](mailto:kcudding@uwaterloo.ca))*
 
 Link to access forms: https://drive.google.com/drive/folders/1pOb5vvewamX2NBUAjYhfmXWqa57g3aVA?usp=sharing 

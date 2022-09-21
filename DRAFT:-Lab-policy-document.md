@@ -122,6 +122,19 @@ Inclusivity training
 
 ### Role expectations
 
+#### Undergraduate technicians
+
+- difference between part-time and coop students (full time and part-time)
+
+
+I'm thinking we have a greater responsibility to provide training that leads to a marketable skills students are 
+
+Undergrad techs can absolutely go on to do 499
+
+Some comments about supervisory hieracrchy and different tasks
+
+#### Graduate students
+
 ### Community outreach
 
 ### Authorship and timely publication

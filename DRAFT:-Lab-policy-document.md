@@ -120,6 +120,16 @@ Quantitative skills
 Inclusivity training
 
 
+Written work
+
+Timelines for submission (3 drafts)
+
+remarks about the number of comments, and how not related to the quality of the work, 
+
+links writing center, good books
+
+
+
 ### Role expectations
 
 #### Undergraduate technicians
@@ -131,9 +141,32 @@ I'm thinking we have a greater responsibility to provide training that leads to 
 
 Undergrad techs can absolutely go on to do 499
 
-Some comments about supervisory hieracrchy and different tasks
+Some comments about supervisory hierarchy and different tasks
+
+Add materials regarding payroll and the Workplace software
 
 #### Graduate students
+
+Add material re:
+
+- Leadership/supervision of undergrads
+
+- add material about mentoring undergrads
+
+- apprenticeship model to mastery... 
+research proposal, submit a manuscript, quantitative skills!, writing
+
+(leadership, grant proposal and research proposals, 
+multiple coauthors, budgeting university purchasing, teaching, make contacts)
+
+
+- management of your time
+
+- more responsibilities than being an undergrad
+
+- grad full-time  
+
+
 
 ### Community outreach
 

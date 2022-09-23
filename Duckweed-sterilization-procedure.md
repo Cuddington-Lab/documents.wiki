@@ -1,4 +1,3 @@
-[draft]
 Procedure to transfer field-collected duckweeds to lab conditions (sterilization)
 
 1. Wash duckweed fronds with deionized (DI) water 

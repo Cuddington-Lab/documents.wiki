@@ -2,7 +2,7 @@ By: Amihan Bularan and Debora Andrade_Pereira
 
 1) Open ImageJ software
 
-2) Drag and drop a picture containing all duckweeds within a petri dish (this means that this process will be repeated 3 times for each replicate)
+2) Drag and drop a given duckweed picture
 
 3) Select the "straight" line tool 
 

@@ -25,3 +25,7 @@ By: Amihan Bularan and Debora Andrade_Pereira
 9) We can then zoom in and use the Selection Brush tool to manually change what is highlighted. Most of the time we don't really need to, but sometimes we need to un-select roots or reflections, or fill in holes
 
 ![image6](https://user-images.githubusercontent.com/91338311/192572862-ed85327a-7e71-477b-903a-995a830fc091.png)
+
+10) Click Analyze > Measure
+
+11) Take a screen shot of the manipulated image next to the measured area results

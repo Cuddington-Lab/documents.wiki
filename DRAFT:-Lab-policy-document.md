@@ -66,7 +66,7 @@ Similarly, every member of the lab, regardless of identity, is entitled to a saf
 Question everything, and respect everyone.
 
 ### Health and Safety
-1. In case of injury. Location of first aid kit
+1. In case of injury. Location of first aid kit ![](https://github.com/Cuddington-Lab/documents/blob/main/FirstAidLoc.jpg)
 1. hazardous material spill
 1. broken glass
 1. Safety training requirements: Please see the list here: https://github.com/Cuddington-Lab/documents/wiki/Onboarding-for-New-Lab-Techs:-Training-and-Safety-Forms

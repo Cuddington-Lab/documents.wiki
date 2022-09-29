@@ -24,4 +24,6 @@ Link to access training: https://uwaterloo.ca/accessibility/accessibility-traini
 
 2. *NSERC consent (submit to Kim - [kcudding@uwaterloo.ca](mailto:kcudding@uwaterloo.ca))*
 
+3. *Alcohol burner safety training form (submit to Kim - [kcudding@uwaterloo.ca](mailto:kcudding@uwaterloo.ca))*
+
 Link to access forms: https://drive.google.com/drive/folders/1pOb5vvewamX2NBUAjYhfmXWqa57g3aVA?usp=sharing 

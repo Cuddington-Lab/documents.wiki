@@ -30,19 +30,31 @@ Duckweed is to be transferred in the laminar flow room (use lab key to open the 
 
 a. After 120h, stop incubators
 (follow printed guidelines, close to computer)
+
 b. Save protocol data
+
 c. Perform duckweed and aphid counts (blue notebook)
+
 d. Discard aphids and plants
 
+
 Lab duckweed: In the laminar flow room
+
 e. Take pictures (1 picture for each incubator) using black background and ruler, and save them here: https://drive.google.com/drive/folders/1JTaIjlYubo7RZsXuzb6pdfUVL1ZB2vBW
+
 f. Place fronds on labeled filter paper for drying (1 paper for each incubator)
+
 g. Re-label petri dishes with "R2" instead of "R1" (as this is the 2nd time the nutritional media is being used; repeat this process up to "R3"; after that, media should be discarded)
+
 h. Place petri dishes and trays back in incubators 
 
+
 Field duckweed:
+
 i. Take pictures (1 picture for each incubator) using black background and ruler, and save them here: https://drive.google.com/drive/folders/1JTaIjlYubo7RZsXuzb6pdfUVL1ZB2vBW
+
 j. Place fronds on labeled filter paper for drying (1 paper for each incubator)
+
 k. Discard field duckweed nutritional media on appropriate bottle (small fridge)
 
 l. Place filter papers in between 2 glass petri dishes and dry for 24h at 60C

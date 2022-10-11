@@ -28,26 +28,28 @@ Duckweed is to be transferred in the laminar flow room (use lab key to open the 
 
 ## Experiment End Procedure
 
-Once the duckweed experiment is over on Wednesday, transfer the duckweed jars to the laminar flow room. Gloves are required to avoid contamination.
+a. After 120h, stop incubators
+(follow printed guidelines, close to computer)
+b. Save protocol data
+c. Perform duckweed and aphid counts (blue notebook)
+d. Discard aphids and plants
 
-1.  For the flow hood, turn on the light (red power button) and the fan (black turbine) to start the laminar flow.
+Lab duckweed: In the laminar flow room
+e. Take pictures (1 picture for each incubator) using black background and ruler, and save them here: https://drive.google.com/drive/folders/1JTaIjlYubo7RZsXuzb6pdfUVL1ZB2vBW
+f. Place fronds on labeled filter paper for drying (1 paper for each incubator)
+g. Re-label petri dishes with "R2" instead of "R1" (as this is the 2nd time the nutritional media is being used; repeat this process up to "R3"; after that, media should be discarded)
+h. Place petri dishes and trays back in incubators 
 
-2.  Use ethanol (in flammable cabinet) to wipe the counter in the laminar flow room with paper towel.
+Field duckweed:
+i. Take pictures (1 picture for each incubator) using black background and ruler, and save them here: https://drive.google.com/drive/folders/1JTaIjlYubo7RZsXuzb6pdfUVL1ZB2vBW
+j. Place fronds on labeled filter paper for drying (1 paper for each incubator)
+k. Discard field duckweed nutritional media on appropriate bottle (small fridge)
 
-3.  Fill the glass alcohol burner with ethanol if low, and adjust the rope if necessary.
+l. Place filter papers in between 2 glass petri dishes and dry for 24h at 60C
 
-4.  Light the glass alcohol burner with a flame lighter and sterilize the titanium loop. Note that the due to the active air flow, the flame will bend away from the wall (i.e. towards you) so be careful!
-    -   Sterilization - place the loop in the flame from the glass alcohol burner above the wick, then remove when the loop glows red. The loop should cool after \~1-2 seconds.
+m. Update metafile with duckweed reproduction numbers: https://github.com/Cuddington-Lab/thermal-experiments/blob/main/metafile_autocorrelation_2022-2023.csv
 
-5.  Count the duckweed fronds in each jar and log into the experiment diary. 
-
-6. Remove the duckweed from the jars and place in a water filled petri dish. Make sure to sterilize the titanium loop everytime.
-
-7. Pour the hoglands solution back into the used solution container. If the solution has been used twice, discard.
-
-8. Ensure all the jars are emptied and discard the duckweed.
-
-9. Rinse the jars and place to dry.
+n. Wash dirty recipients
 
 10. Post experiment statistical analysis
 * Confirm that temperature data was recorded (excel file)

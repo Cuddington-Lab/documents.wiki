@@ -38,30 +38,31 @@ c. Perform duckweed and aphid counts (blue notebook)
 d. Discard aphids and plants
 
 
-Lab duckweed: In the laminar flow room
+Lab duckweed (incubators 2,3,4): In the laminar flow room
 
 e. Take pictures (1 picture for each incubator) using black background and ruler, and save them here: https://drive.google.com/drive/folders/1JTaIjlYubo7RZsXuzb6pdfUVL1ZB2vBW
 
 f. Place fronds on labeled filter paper for drying (1 paper for each incubator)
 
-g. Re-label petri dishes with "R2" instead of "R1" (as this is the 2nd time the nutritional media is being used; repeat this process up to "R3"; after that, media should be discarded)
+g. Re-label petri dishes with "R2" instead of "R1" (as this is the 2nd time the nutritional media is being used; repeat this process up to "R3"; after that, media should be discarded and petri dishes should be washed for reuse)
 
 h. Place petri dishes and trays back in incubators 
 
+i. Incubator 5 (constant temperature experiment): discard field duckweeds, media, and petri dishes; re-label lab duckweed petri dishes and place them back on incubators (unless "R3" is written on petri dishes, in this case follow same instructions as in letter "g")
 
-Field duckweed:
+Field duckweed (incubators 2,3,4):
 
-i. Take pictures (1 picture for each incubator) using black background and ruler, and save them here: https://drive.google.com/drive/folders/1JTaIjlYubo7RZsXuzb6pdfUVL1ZB2vBW
+j. Take pictures (1 picture for each incubator) using black background and ruler, and save them here: https://drive.google.com/drive/folders/1JTaIjlYubo7RZsXuzb6pdfUVL1ZB2vBW
 
-j. Place fronds on labeled filter paper for drying (1 paper for each incubator)
+k. Place fronds on labeled filter paper for drying (1 paper for each incubator)
 
-k. Discard field duckweed nutritional media on appropriate bottle (small fridge)
+l. Discard field duckweed nutritional media on appropriate bottle (small fridge)
 
-l. Place filter papers in between 2 glass petri dishes and dry for 24h at 60C
+m. Place filter papers in between 2 glass petri dishes and dry for 24h at 60C
 
-m. Update metafile with duckweed reproduction numbers: https://github.com/Cuddington-Lab/thermal-experiments/blob/main/metafile_autocorrelation_2022-2023.csv
+n. Update metafile with duckweed reproduction numbers: https://github.com/Cuddington-Lab/thermal-experiments/blob/main/metafile_autocorrelation_2022-2023.csv
 
-n. Wash dirty recipients
+o. Wash dirty recipients
 
 10. Post experiment statistical analysis
 * Confirm that temperature data was recorded (excel file)

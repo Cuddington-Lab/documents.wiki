@@ -31,7 +31,7 @@ Duckweed is to be transferred in the laminar flow room (use lab key to open the 
 a. After 120h, stop incubators
 (follow printed guidelines, close to computer)
 
-b. Save protocol data
+b. Save protocol files here: https://github.com/Cuddington-Lab/thermal-experiments/tree/main/autocorrelation/thermallog_2022
 
 c. Perform duckweed and aphid counts (blue notebook)
 

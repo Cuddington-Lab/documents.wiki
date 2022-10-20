@@ -67,7 +67,9 @@ Question everything, and respect everyone.
 
 ### Health and Safety
 1. In case of injury, the first aid kit is located in the overhead shelves closest to the laminar flow room. ![Image showing the location of the first aid kit. ](https://github.com/Cuddington-Lab/documents/blob/main/FirstAidLoc.jpg)
-1. hazardous material spill. Protocols for handling spills are outlined on the Hazardous Materials poster on the corkboard near the laminar flow room. Spill kits are in the same shelf as the first aid kit. [Image of hazardous materials poster?]
+1. hazardous material spill. Protocols for handling spills are outlined on the Hazardous Materials poster on the corkboard near the laminar flow room. Spill kits are in the same shelf as the first aid kit. 
+![1](https://user-images.githubusercontent.com/91338311/196961672-e52b183d-1216-4b08-a00d-8a852b1eab91.jpg)
+![2](https://user-images.githubusercontent.com/91338311/196961670-071bd762-6255-46f9-a196-0158cc1262fb.jpg)
 1. In case of broken glass, the broken glass container is under the sink in front of the incubators. ![](https://github.com/Cuddington-Lab/documents/blob/main/BrokenGlassLoc.jpg)
 1. Safety training requirements: Please see the list here: https://github.com/Cuddington-Lab/documents/wiki/Onboarding-for-New-Lab-Techs:-Training-and-Safety-Forms
 1. working with biological hazards (e.g. invasive species, giant hogweed)

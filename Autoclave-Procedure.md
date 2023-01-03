@@ -1,4 +1,13 @@
-Every week the jars and beakers used for the [Duckweed Experiment](https://github.com/Cuddington-Lab/documents/wiki/Duckweed-Experimental-Procedure#duckweed-experimental-procedure) need to be sterilized via autoclave. To prepare for autoclave:
+Every week the jars and beakers used for the [Duckweed Experiment](https://github.com/Cuddington-Lab/documents/wiki/Duckweed-Experimental-Procedure#duckweed-experimental-procedure) need to be sterilized via autoclave. 
+
+For undergraduate technicians performing this procedure unsupervised: 
+1. Go to the autoclave calendar (see instructions below on "Scheduling the autoclave")
+2. Get in touch with a person who has scheduled an autoclave time and check if we can autoclave our material together with them
+3. Use the cart to take our material to the autoclave room sometime before the scheduled time; pick up our tray upon completion
+
+For graduate students:
+
+To prepare for autoclave:
 
 ## Scheduling the autoclave
 1. Open outlook calendar, you should see an "Add Calendar" button on the left side, then you can choose "Add from Directory" and search for SCI BIO-B2-354.

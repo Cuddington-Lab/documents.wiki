@@ -1,22 +1,18 @@
 Every week the jars and beakers used for the [Duckweed Experiment](https://github.com/Cuddington-Lab/documents/wiki/Duckweed-Experimental-Procedure#duckweed-experimental-procedure) need to be sterilized via autoclave. 
 
-**For undergraduate technicians performing this procedure unsupervised:**
-1. Go to the autoclave calendar (see instructions below on "Scheduling the autoclave")
-2. Get in touch with a person who has scheduled an autoclave time and check if we can autoclave our material together with them
-3. Use the cart to take our material to the autoclave room sometime before the scheduled time; pick up our tray upon completion
-
-**For graduate students:**
+**This procedure can only be performed by graduate students or by undergraduate students while supervised by graduate students**
 
 To prepare for autoclave:
 
 ## Scheduling the autoclave
-1. Open outlook calendar, you should see an "Add Calendar" button on the left side, then you can choose "Add from Directory" and search for SCI BIO-B2-354.
-2. Once added, you can see the times and people that have booked the autoclave. 
-3. Find an open time slot that you or another lab tech will be present for. The time slot must be 1 hour long (our cycle is actually 65 minutes + some warmup and cooldown time, so try not to squeeze it in right before someone else's booking).
-4. Book the time slot, following the instructions in the pdf you should have been sent somewhere. The short version: In 'Subject', enter your name, PI's name; equipment name, cycle #. Invite the room (SCI BIO-B2-354) as an attendee. Input the room as the location as well.
+1. Go to the equipment booking website: https://uwaterloo.ca/biology/services-and-resources/molecular-biology-core-facility/molecular-biology-core-facility-mbcf-equipment-booking
+2. Select "C3PO Big Autoclave in B2-354"
+3. Enter your uWaterloo user name
+4. Select "Gravity 2: Sterilize 45min; dry 20 min; 1 hour 30 minutes"
+5. Select date and time
 
 ## Running the autoclave
-1. Prepare items for autoclave. Jars should be loosely capped, with a strip of autoclave tape applied on the cap. Beakers should be loosely covered with aluminium foil, with a strip of autoclave tape applied to the foil. Metal utensils such as tweezers and scoops can be wrapped in aluminium foil, again with a strip of autoclave tape. Write "B2-241" on each strip of tape. 
+1. Prepare items for autoclave. Jars should be loosely capped, with a strip of autoclave tape applied on the cap. Beakers should be loosely covered with aluminum foil, with a strip of autoclave tape applied to the foil. Metal utensils such as tweezers and scoops can be wrapped in aluminum foil, again with a strip of autoclave tape. Write "B2-241" on each strip of tape. 
 2. Place everything in the white plastic tray. DO NOT use any other trays. 
 3. Bring the tray to the autoclave room, B2-354. Use the cart and take the elevator in the STC connection, DO NOT carry it by hand. Going up and down stairs with a tray full of glassware is an accident waiting to happen.
 4. Fill in the sign in sheet with your name, start time, selected cycle (Gravity), length of cycle, supervisor (Cuddington) and extension number (33669).

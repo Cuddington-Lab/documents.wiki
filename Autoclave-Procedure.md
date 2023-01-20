@@ -6,6 +6,7 @@ To prepare for autoclave:
 
 ## Scheduling the autoclave
 1. Go to the booking website
+
 Big autoclave in B2-354: https://uwaterloo.ca/biology/services-and-resources/molecular-biology-core-facility/molecular-biology-core-facility-mbcf-equipment-booking
 
 Small autoclave in B2-354: https://outlook.office365.com/owa/calendar/bkg-R2D2SmallAutoclaveinB2354@uwaterloo.ca/bookings/

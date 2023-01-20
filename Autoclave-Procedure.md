@@ -33,3 +33,5 @@ Small autoclave in B2-354: https://outlook.office365.com/owa/calendar/bkg-R2D2Sm
 14. Bring tray back to lab once it is cool enough to handle. Don't remove the jar caps or tin foil off the beakers (this ensures the inside remains sterile). Note: the autoclave tape will have black stripes, indicating the marked material has been autoclaved
 
 Note if autoclaving in B1-376: empty the condensation bottle (which is on the left side of the autoclave) after you finished the autoclave in B1-376 before you leave, otherwise the water will overflow. 
+
+Contact person for questions: Akash Jairaj, MBCF co-ordinator (ajairaj@uwaterloo.ca)

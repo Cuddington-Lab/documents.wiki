@@ -10,6 +10,7 @@ To prepare for autoclave:
 Big autoclave in B2-354: https://uwaterloo.ca/biology/services-and-resources/molecular-biology-core-facility/molecular-biology-core-facility-mbcf-equipment-booking
 
 Small autoclave in B2-354: https://outlook.office365.com/owa/calendar/bkg-R2D2SmallAutoclaveinB2354@uwaterloo.ca/bookings/
+
 2. Select the relevant autoclave
 3. Enter your uWaterloo user name
 4. Select "Gravity 2: Sterilize 45min; dry 20 min; 1 hour 30 minutes"

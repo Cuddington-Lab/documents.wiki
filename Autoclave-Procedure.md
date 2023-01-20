@@ -1,12 +1,14 @@
 Every week the jars and beakers used for the [Duckweed Experiment](https://github.com/Cuddington-Lab/documents/wiki/Duckweed-Experimental-Procedure#duckweed-experimental-procedure) need to be sterilized via autoclave. 
 
-**This procedure can only be performed by graduate students or by undergraduate students while supervised by graduate students**
+**This procedure can only be performed by graduate students, or by undergraduate students while supervised by graduate students**
 
 To prepare for autoclave:
 
 ## Scheduling the autoclave
-1. Go to the equipment booking website: https://uwaterloo.ca/biology/services-and-resources/molecular-biology-core-facility/molecular-biology-core-facility-mbcf-equipment-booking
-2. Select "C3PO Big Autoclave in B2-354"
+1. Go to the booking website
+Big autoclave in B2-354: https://uwaterloo.ca/biology/services-and-resources/molecular-biology-core-facility/molecular-biology-core-facility-mbcf-equipment-booking
+Small autoclave in B2-354: https://outlook.office365.com/owa/calendar/bkg-R2D2SmallAutoclaveinB2354@uwaterloo.ca/bookings/
+2. Select the relevant autoclave
 3. Enter your uWaterloo user name
 4. Select "Gravity 2: Sterilize 45min; dry 20 min; 1 hour 30 minutes"
 5. Select date and time

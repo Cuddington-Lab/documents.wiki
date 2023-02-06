@@ -1,4 +1,4 @@
-**Training:**
+**University Required Training:**
 
 1. *Lab Safety (SO1010)*
 
@@ -18,13 +18,15 @@ Link to access training: https://uwaterloo.ca/accessibility/accessibility-traini
 
 **After completed, please send a PDF copy of Workday records (Learning tab) to the lab tech lead; if Workday is not yet showing this information, you can send a screenshot of Learn that shows course completion information**
 
+**Lab specific training**
+
+1. Ethanol and Ethanol burner: All staff who will be working with the alcohol burner but receive specific training before engaging in this task. The list of required training and information documents are here [Ethanol SOP](https://github.com/Cuddington-Lab/documents/blob/main/sop_ethanol_KC.pdf) and [Ethanol burner](https://github.com/Cuddington-Lab/documents/blob/main/sop_ethanolburner_KC.pdf). Each document must be signed and acknowledged by Dr. Cuddington before staff can engage in this task. 
+
 **Forms:**
 
 1. *MBCF user agreement (submit to Andrew Doxey - [andrew.doxey@uwaterloo.ca](mailto:andrew.doxey@uwaterloo.ca))*
 
 2. *NSERC consent (submit to Kim - [kcudding@uwaterloo.ca](mailto:kcudding@uwaterloo.ca))*
-
-3. *Alcohol burner safety training form (submit to Kim - [kcudding@uwaterloo.ca](mailto:kcudding@uwaterloo.ca))*
 
 4. *Working alone form (submit to Kim - [kcudding@uwaterloo.ca](mailto:kcudding@uwaterloo.ca))*
 

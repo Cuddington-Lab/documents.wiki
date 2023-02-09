@@ -24,29 +24,8 @@ In order for research to be fun and productive, we need rules of conduct and pra
 6. You will need a github account [http://www.quantitative-biology.ca/git-and-github.html#install-the-git-application-on-your-machine](http://www.quantitative-biology.ca/git-and-github.html#install-the-git-application-on-your-machine) and an email address. Currently the lab calendar is housed on google, so a gmail account may be useful. Set up instructions here:[https://support.google.com/mail/answer/56256?hl=en](https://support.google.com/mail/answer/56256?hl=en)
 
 ## Health and Safety
-1. **In case of injury**, the first aid kit is located in the overhead shelves closest to the laminar flow room. ![Image showing the location of the first aid kit. ](https://github.com/Cuddington-Lab/documents/blob/main/FirstAidLoc.jpg)
 
-</br></br>
-1. **Hazardous material spill**. Protocols for handling spills are outlined on the Hazardous Materials poster on the corkboard near the laminar flow room. Spill kits are in the same shelf as the first aid kit. 
-![1](https://user-images.githubusercontent.com/91338311/196961997-d7b0a5fc-7c77-40e5-a63d-9fa08d9e0542.jpg)
-![2](https://user-images.githubusercontent.com/91338311/196961670-071bd762-6255-46f9-a196-0158cc1262fb.jpg)
-
-
-1. **Broken glass**, the broken glass container is under the sink in front of the incubators. ![](https://github.com/Cuddington-Lab/documents/blob/main/BrokenGlassLoc.jpg)
-
-1. Safety training requirements: Please see the list here for new employees: https://github.com/Cuddington-Lab/documents/wiki/Onboarding-for-New-Lab-Techs:-Training-and-Safety-Forms. 
-
-There are specific requirements for several lab procedures
-**Lab specific training**
-
-1. Ethanol and Ethanol burner: All staff who will be working with the alcohol burner but receive specific training before engaging in this task. The list of required training and information documents are here [Ethanol SOP](https://github.com/Cuddington-Lab/documents/blob/main/sop_ethanol_KC.pdf), ethanol burner risk assessment (https://github.com/Cuddington-Lab/documents/blob/main/ethanolburner_risk_assessment_v1.1_jul2019_0.pdf), [Ethanol burner](https://github.com/Cuddington-Lab/documents/blob/main/sop_ethanolburner_KC.pdf). Each safe operating procedure (SOP) document must be signed and acknowledged by Dr. Cuddington before staff can engage in this task. 
-
-2. Dry sterilization using the lab oven: 
-
-
-1. working with biological hazards (e.g. invasive species, giant hogweed)
-
-1. Contact numbers:
+### Contact numbers:
 
 > * Police: Ext. 22222 or 519-888-4911
 > * First aiders in department
@@ -55,6 +34,44 @@ There are specific requirements for several lab procedures
 > * Workplace violence
 > * Plant Operations (Maintenance and repairs): Ext. 43793 or 519-888-4813, or email pltops.maintenance@uwaterloo.ca
 
+
+
+
+###In case of injury The first aid kit is located in the overhead shelves closest to the laminar flow room. 
+
+![Image showing the location of the first aid kit. ](https://github.com/Cuddington-Lab/documents/blob/main/FirstAidLoc.jpg)
+
+</br></br>
+
+
+## Hazardous material spill 
+
+Protocols for handling spills are outlined on the Hazardous Materials poster on the corkboard near the laminar flow room. Spill kits are in the same shelf as the first aid kit. 
+
+![1](https://user-images.githubusercontent.com/91338311/196961997-d7b0a5fc-7c77-40e5-a63d-9fa08d9e0542.jpg)
+![2](https://user-images.githubusercontent.com/91338311/196961670-071bd762-6255-46f9-a196-0158cc1262fb.jpg)
+
+
+### Broken glass
+
+The broken glass container is under the sink in front of the incubators. 
+
+![](https://github.com/Cuddington-Lab/documents/blob/main/BrokenGlassLoc.jpg)
+
+### Safety training requirements
+
+Please see the list here for new employees: https://github.com/Cuddington-Lab/documents/wiki/Onboarding-for-New-Lab-Techs:-Training-and-Safety-Forms. 
+
+There are specific requirements for several lab procedures
+
+**Lab specific training**
+
+1. Ethanol and Ethanol burner: All staff who will be working with the alcohol burner but receive specific training before engaging in this task. The list of required training and information documents are here [Ethanol SOP](https://github.com/Cuddington-Lab/documents/blob/main/sop_ethanol_KC.pdf), ethanol burner risk assessment (https://github.com/Cuddington-Lab/documents/blob/main/ethanolburner_risk_assessment_v1.1_jul2019_0.pdf), [Ethanol burner](https://github.com/Cuddington-Lab/documents/blob/main/sop_ethanolburner_KC.pdf). Each safe operating procedure (SOP) document must be signed and acknowledged by Dr. Cuddington before staff can engage in this task. 
+
+2. Dry sterilization using the lab oven: 
+
+
+1. working with biological hazards (e.g. invasive species, giant hogweed)
 
 
 

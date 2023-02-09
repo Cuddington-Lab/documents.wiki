@@ -35,16 +35,16 @@ In order for research to be fun and productive, we need rules of conduct and pra
 > * Plant Operations (Maintenance and repairs): Ext. 43793 or 519-888-4813, or email pltops.maintenance@uwaterloo.ca
 
 
+### First Aid Kit
 
-
-###In case of injury The first aid kit is located in the overhead shelves closest to the laminar flow room. 
+The first aid kit is located in the overhead shelves closest to the laminar flow room. 
 
 ![Image showing the location of the first aid kit. ](https://github.com/Cuddington-Lab/documents/blob/main/FirstAidLoc.jpg)
 
 </br></br>
 
 
-## Hazardous material spill 
+### Hazardous material spill 
 
 Protocols for handling spills are outlined on the Hazardous Materials poster on the corkboard near the laminar flow room. Spill kits are in the same shelf as the first aid kit. 
 

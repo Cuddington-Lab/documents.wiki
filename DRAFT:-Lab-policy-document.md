@@ -10,7 +10,7 @@ Version 0, June 2022
 
 (Update by Kim Cuddington)
 
-This document is being created using Silan, M., Bellemin, R., Dujols, O., Sparacio, A., Adetula, A., & IJzerman, H. (2021). CO-RE Lab Lab Philosophy v5. Retrieved from [https://doi.org/10.31234/osf.io/6jmhe](https://doi.org/10.31234/osf.io/6jmhe) as a reference
+This document is being created using a document by *Silan, M., Bellemin, R., Dujols, O., Sparacio, A., Adetula, A., & IJzerman, H. (2021). CO-RE Lab Lab Philosophy v5. Retrieved from [https://doi.org/10.31234/osf.io/6jmhe](https://doi.org/10.31234/osf.io/6jmhe)* as our reference
 
 ## Preamble
 In order for research to be fun and productive, we need rules of conduct and practice to ensure inclusivity, fair dealing and collegiality. At the same time, research is hard work, and therefore those that do not work, disrupt work, falsisfy work, or even attempt to take credit for the work of others, have no place in this space. This document is a set of guidelines to make research happen in the best way possible.
@@ -39,7 +39,7 @@ In order for research to be fun and productive, we need rules of conduct and pra
 
 The first aid kit is located in the overhead shelves closest to the laminar flow room. 
 
-![Image showing the location of the first aid kit. ](https://github.com/Cuddington-Lab/documents/blob/main/FirstAidLoc.jpg)
+![Image showing the location of the first aid kit. ](https://github.com/Cuddington-Lab/documents/blob/main/FirstAidLoc.jpg){ 40% } 
 
 </br></br>
 

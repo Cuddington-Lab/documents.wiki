@@ -25,10 +25,27 @@ In order for research to be fun and productive, we need rules of conduct and pra
 
 ## Health and Safety
 
+See departmental information here [https://uwaterloo.ca/biology/services-and-resources/safety-information](https://uwaterloo.ca/biology/services-and-resources/safety-information)
+
 ### Contact numbers:
 
 > * Police: Ext. 22222 or 519-888-4911
 > * First aiders in department
+<p><span>Our Current Biology Department First<span> </span></span>Aiders<span class="last-visible"><span> </span>(as of May 2021):</span></p>
+
+<div>
+<div class="tablesaw-bar tablesaw-mode-stack"> </div>
+
+								
+
+Name | Office | Extension
+-- | -- | --
+Mishi Groh | B2-345C | 32375
+Scott Liddycoat | B1-290 | 32353
+Susan Whyte | ESC-351C | 36394
+
+</div>
+
 > * Fire deputy
 > * Mental health issues
 > * Workplace violence

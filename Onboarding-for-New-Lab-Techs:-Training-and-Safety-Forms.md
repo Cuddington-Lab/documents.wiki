@@ -20,7 +20,7 @@ Link to access training: https://uwaterloo.ca/accessibility/accessibility-traini
 
 **Lab specific training**
 
-1. Ethanol and Ethanol burner: All staff who will be working with the alcohol burner but receive specific training before engaging in this task. The list of required training and information documents are here [Ethanol SOP](https://github.com/Cuddington-Lab/documents/blob/main/sop_ethanol_KC_signed.pdf) and [Ethanol burner](https://github.com/Cuddington-Lab/documents/blob/main/sop_ethanolburner_KC_signed.pdf). Each document must be signed and acknowledged by Dr. Cuddington before staff can engage in this task. 
+1. Ethanol and Ethanol burner: All staff who will be working with the alcohol burner but receive specific training before engaging in this task. The list of required training and information documents are here [Ethanol SOP](https://github.com/Cuddington-Lab/documents/blob/main/sop_ethanol_signed.pdf) and [Ethanol burner](https://github.com/Cuddington-Lab/documents/blob/main/sop_ethanolburner_signed.pdf). Each document must be signed and acknowledged by Dr. Cuddington before staff can engage in this task. 
 
 **Forms:**
 

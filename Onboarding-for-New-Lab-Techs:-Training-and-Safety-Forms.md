@@ -24,10 +24,9 @@ Link to access training: https://uwaterloo.ca/accessibility/accessibility-traini
 
 **Forms:**
 
-1. *MBCF user agreement (submit to Andrew Doxey - [andrew.doxey@uwaterloo.ca](mailto:andrew.doxey@uwaterloo.ca))*
+1. *[MBCF user agreement](https://github.com/Cuddington-Lab/documents/blob/main/MBCF%20user%20agreement_Feb5_2021.pdf) (submit to Andrew Doxey - [andrew.doxey@uwaterloo.ca](mailto:andrew.doxey@uwaterloo.ca))*
 
-2. *NSERC consent (submit to Kim - [kcudding@uwaterloo.ca](mailto:kcudding@uwaterloo.ca))*
 
-4. *Working alone form (submit to Kim - [kcudding@uwaterloo.ca](mailto:kcudding@uwaterloo.ca))*
+2. *[NSERC consent](https://github.com/Cuddington-Lab/documents/blob/main/NSERC%20consent%20F100D_e.pdf) (submit to Kim - [kcudding@uwaterloo.ca](mailto:kcudding@uwaterloo.ca))*
 
-Link to access forms: https://drive.google.com/drive/folders/1pOb5vvewamX2NBUAjYhfmXWqa57g3aVA?usp=sharing 
+4. *[Working alone form](https://github.com/Cuddington-Lab/documents/blob/main/working_alone_template_kc_20211207.docx) (submit to Kim - [kcudding@uwaterloo.ca](mailto:kcudding@uwaterloo.ca))*

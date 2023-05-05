@@ -27,6 +27,7 @@ Link to access training: https://uwaterloo.ca/accessibility/accessibility-traini
 1. *[MBCF user agreement](https://github.com/Cuddington-Lab/documents/blob/main/MBCF%20user%20agreement_Feb5_2021.pdf) (submit to Andrew Doxey - [andrew.doxey@uwaterloo.ca](mailto:andrew.doxey@uwaterloo.ca))* - for those using the autoclave
 
 
-2. *[NSERC consent](https://github.com/Cuddington-Lab/documents/blob/main/NSERC%20consent%20F100D_e.pdf) (upload to Google Drive- [[kcudding@uwaterloo.ca](https://drive.google.com/drive/folders/1L6OUngiXWd3lNeAMl7c1qKxlDOoDgski)](https://drive.google.com/drive/folders/1L6OUngiXWd3lNeAMl7c1qKxlDOoDgski))*
+2. *[NSERC consent](https://github.com/Cuddington-Lab/documents/blob/main/NSERC%20consent%20F100D_e.pdf) (email to lab tech lead)
+Signed forms are stored here: https://drive.google.com/drive/folders/1L6OUngiXWd3lNeAMl7c1qKxlDOoDgski
 
 3. *[Working alone form](https://github.com/Cuddington-Lab/documents/blob/main/working_alone_template_kc_20211207.docx) (email to lab tech lead)*

@@ -12,7 +12,7 @@ Duckweed is to be transferred in the laminar flow room (use lab key to open the 
 
 4.  Select the newest source culture for field *Lemna minor* and *Landoltia punctata* in petri dishes in the duckweed storage incubator
 
-5. Using a sterilized tweezer (stored in the oven), separate a single mature duckweed daughter frond and place it in a well. Daughter fronds can be differentiated from their mothers because of they will be attached to either the right or the left side of the meristematic pocket of a mother frond. Their roots will also be smaller. Repeat this process up to a total of 12 fronds of each species. Ensure there are no visible new fronds germinating from the fronds you selected for the experiment
+5. Using a sterilized tweezer (stored in the oven), separate a single mature duckweed daughter frond and place it in a well. Daughter fronds can be differentiated from their mothers because they will be attached to either the right or the left side of the meristematic pocket of a mother frond. Their roots will also be smaller. Repeat this process up to a total of 12 fronds of each species. Ensure there are no visible new fronds germinating from the fronds you selected for the experiment
 
 6.  Repeat step #5 for each of the 4 well plates which will integrate experiments
 

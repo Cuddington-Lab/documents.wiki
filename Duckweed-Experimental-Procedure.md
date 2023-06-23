@@ -8,7 +8,7 @@ Duckweed is to be transferred in the laminar flow room (use lab key to open the 
 
 2.  Use ethanol to wipe the counter in the laminar flow room with a Kimwipe
 
-3.  Pour \~0.5 mL of the growth medium Hoagland's solution (transparent bottle in large fridge) with a micropipette into each well of a 24-well plate. If using a well plate which already contains nutritional media, complete wells with media as needed. If using a used but empty well plate, spray it with ethanol in the laminar flow room and wait 5 minutes. Next, wipe it using a Kimwipe and proceed with nutritional media filling. 
+3.  Dispense \~0.5 mL of the growth medium Hoagland's solution (transparent bottle in large fridge) with a micropipette into each well of a 24-well plate. If using a well plate which already contains nutritional media, complete wells with media as needed. If using a used but empty well plate, spray it with ethanol in the laminar flow room and wait 5 minutes. Next, wipe it using a Kimwipe and proceed with nutritional media filling. 
 
 4.  Select the newest source culture for field *Lemna minor* and *Landoltia punctata* in petri dishes in the duckweed storage incubator
 
@@ -30,6 +30,8 @@ Duckweed is to be transferred in the laminar flow room (use lab key to open the 
 
 2.  In the laminar flow room, perform duckweed counts and note them on the lab notebook
 
-3.  Erase the labelling and place the well plates back in the storage incubator
+3.  Discard the duckweeds (place them in the refrigerator for posterior drying)
+
+4.  Erase the labelling and place the well plates back in the storage incubator
 
 ** In case of contamination, proceed with counting as usual and note on the notebook (eg., "LP had 2 contaminated wells"). Then, discard the media in the sink, wipe the well plate using a paper towel and discard it in the recyclable garbage. If a new well plate is needed for next experiment, take one from the white box on the floor, close to the cabinet in front of the incubators

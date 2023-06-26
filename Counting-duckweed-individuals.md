@@ -10,5 +10,5 @@ Picture source: Laird, R. A., & Barks, P. M. (2018). Skimming the surface: duckw
 Dead individuals: fronds are considered as dead when more than ~90% of their surface area has lost pigmentation.
 
 Living and dead fronds should be counted separately, as per the example below:
-LM living: 3+5+2
+LM living: 3+5+2  
 LM dead: 0+1+2  

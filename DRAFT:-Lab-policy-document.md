@@ -138,6 +138,8 @@ Question everything, and respect everyone.
 
 ### Conflict resolution
 
+https://www.science.org/content/article/conflict-your-research-group-here-are-four-strategies-finding-resolution
+
 ### Professional conduct
 No sleeping in the lab or making kraft dinner on the bunsen burner
 

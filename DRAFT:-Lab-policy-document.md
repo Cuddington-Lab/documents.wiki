@@ -142,6 +142,8 @@ https://www.science.org/content/article/conflict-your-research-group-here-are-fo
 
 https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/conflict-management-instructors
 
+https://www.ascb.org/careers/conflict-lab-problem-opportunity/
+
 ### Professional conduct
 No sleeping in the lab or making kraft dinner on the bunsen burner
 

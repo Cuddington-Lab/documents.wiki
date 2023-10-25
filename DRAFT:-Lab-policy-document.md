@@ -140,6 +140,20 @@ Question everything, and respect everyone.
 
 https://www.science.org/content/article/conflict-your-research-group-here-are-four-strategies-finding-resolution
 
+conflict happens to everyone
+
+to resolve
+1. assume good intentions
+	1. its probably a misunderstanding, not ill will
+2. listen carefully
+	1. create a safe space to voice concerns (depending on the situation could be one on one, or group meet)
+	2. take feedback seriously
+3. assess severity of the conflict
+	1. small conflicts may be worked out by the students
+	2. document severe issues
+4. be open to change
+	1. ask mentees and colleagues for advice about better ways of working
+
 https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/conflict-management-instructors
 
 https://www.ascb.org/careers/conflict-lab-problem-opportunity/

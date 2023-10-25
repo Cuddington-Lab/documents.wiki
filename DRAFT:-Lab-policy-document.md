@@ -153,12 +153,19 @@ to resolve
 	2. document severe issues
 4. be open to change
 	1. ask mentees and colleagues for advice about better ways of working
+5. don't wait for conflict to solve itself
 
 https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/conflict-management-instructors
-
-https://uwaterloo.ca/conflict-management-human-rights/
+Summary:
+- if conflict gets complicated: refer to Conflict Management and Human Rights Office (CMAHRO, https://uwaterloo.ca/conflict-management-human-rights/)
+- in a situation of violence: University of Waterloo police
 
 https://www.ascb.org/careers/conflict-lab-problem-opportunity/
+
+setting expectations in advance is a manner of reducing conflicts:
+- lab schedules (especially during the break)
+- publication timing
+- sharing lab resources
 
 ### Professional conduct
 No sleeping in the lab or making kraft dinner on the bunsen burner

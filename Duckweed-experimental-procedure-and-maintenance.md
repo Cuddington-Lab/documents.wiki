@@ -118,7 +118,7 @@ Procedure to take photos at the beginning and at the end of the experiment:
 
 - Check if all fronds are appearing in the photo, as sometimes fronds are partially hidden when they are too close to the walls of the wells; re-take photo if needed
 
-- Check photo quality by zooming in; retake if needed
+- Ensure that all plant contours are clear by zooming in; retake if needed
 
 - Rename each photo as the incubator number (eg., inc2, inc3, etc.)
 

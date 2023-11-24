@@ -120,6 +120,8 @@ Procedure to take photos at the beginning and at the end of the experiment:
 
 - Ensure that all plant contours are clear by zooming in; retake if needed
 
+![A good (left) and bad (right) duckweed photo](https://github.com/Cuddington-Lab/documents/blob/cd1c84c8c486321ab5a78da3314a0369ff339c79/blurExample.png)
+
 - Rename each photo as the incubator number (eg., inc2, inc3, etc.)
 
 - Create a new folder corresponding the experiment number (eg., e115, e116, etc.) here: https://drive.google.com/drive/folders/1JTaIjlYubo7RZsXuzb6pdfUVL1ZB2vBW

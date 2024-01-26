@@ -175,7 +175,7 @@ By: Amihan Bularan and Debora Andrade_Pereira
 
 5) Dry in the oven at 60°C for 12h
 
-6) The next day, remove dried fronds from the oven and place plastic clips around the filter papers
+6) The next day, remove dried fronds from the oven and place clothespins around the filter papers to secure dried plants in place
 
 7) Place dried fronds in Ziploc bags, and place these bags in the refrigerator for posterior weighting
 

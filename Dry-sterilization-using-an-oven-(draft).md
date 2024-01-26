@@ -17,7 +17,7 @@ Oven and hot material: Touching any internal parts of the oven or material place
 > - Press "menu" again, and use the side arrows to select the timer (red selection)
 > - Select the amount of hours for the oven run
 > - Confirm using the "menu" button
-> - You are all done. The display will return to its default mode. In the menu bar, the "timer" icon is illuminated and a is rotating
+> - You are all done. The display will return to its default mode. In the menu bar, the "timer" icon will be illuminated and rotating
 - The next day, ensure the oven is turned off and cooled down before opening
 - Close tightly all of the aluminum foil coverings 
 - Remove the sterilized material from the oven

@@ -167,7 +167,7 @@ By: Amihan Bularan and Debora Andrade_Pereira
 
 1) After counting fronds and/or taking pictures of well plates, get 12.5 diameter filter papers (2 per well plate, 1 for each species) and fold them in half
 
-2) Using a regular pen, write down the experiment number, incubator number, and species
+2) Using a regular pen, write on top of each filter paper the experiment number, incubator number, and species
 
 3) Place all fronds of a given treatment / species inside the folded filter paper
 

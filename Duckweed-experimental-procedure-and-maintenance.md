@@ -163,6 +163,22 @@ By: Amihan Bularan and Debora Andrade_Pereira
 
 11) Take a screen shot of the manipulated image next to the measured area results
 
+## <span class="underline">Drying duckweeds</span>
+
+1) After counting fronds and/or taking pictures of well plates, get 12.5 diameter filter papers (2 per well plate, 1 for each species) and fold them in half
+
+2) Using a regular pen, write down the experiment number, incubator number, and species
+
+3) Place all fronds of a given treatment / species inside the folded filter paper
+
+4) Place the filter papers inside glass petri dishes
+
+5) Dry in the oven at 60°C for 12h
+
+6) The next day, remove dried fronds from the oven and place plastic clips around the filter papers
+
+7) Place dried fronds in Ziploc bags, and place these bags in the refrigerator for posterior weighting
+
 ## <span class="underline">Creating a new stock population</span>
 
 Once every month we need to create a new stock population. This is to ensure we have a continuous supply of healthy duckweed.
@@ -180,7 +196,7 @@ Once every month we need to create a new stock population. This is to ensure we 
 6. Label the beaker with the species name and the date.
 
 ## <span class="underline">Discarding non-native specimens</span>
-Non-native duckweeds to Canada such as Wolffia globosa or Landoltia punctata are not directly discarded in the sink or garbage. Use kim wipes or a thin paper towel to filter duckweeds from your media, or get them using tweezers or a spatula if in small quantities. Place the wipes or paper towel in a large glass petri dish located in the refrigerator. When this petri dish is full, place the fronds in the oven and dry for 24h at 60°C. The next day, discard the dried content in the garbage and place the petri dish back in the refrigerator.  
+Non-native duckweeds to Canada such as Wolffia globosa or Landoltia punctata are not directly discarded in the sink or garbage. Use kim wipes or a thin paper towel to filter duckweeds from your media, or get them using tweezers or a spatula if in small quantities. Place the wipes or paper towel in a large glass petri dish located in the refrigerator. When this petri dish is full, place the fronds in the oven and dry for 12h at 60°C. The next day, discard the dried content in the garbage and place the petri dish back in the refrigerator.  
 
 ## <span class="underline">Duckweed sterilization procedure</span>
 ## Procedure to transfer field-collected duckweeds to lab conditions (sterilization)

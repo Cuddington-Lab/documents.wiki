@@ -18,7 +18,7 @@ Oven and hot material: Touching any internal parts of the oven or material place
 > - Select the amount of hours for the oven run
 > - Confirm using the "menu" button
 > - You are all done. The display will return to its default mode. In the menu bar, the "timer" icon will be illuminated and rotating
-- The next day, ensure the oven is turned off and cooled down before opening its door (the door is automatically locked if the temperature is above 80 °C)
+- The next day, ensure the oven is turned off and cooled down before opening its door (the door keeps automatically locked if the temperature is above 80 °C)
 - Close tightly all of the aluminum foil coverings 
 - Remove the sterilized material from the oven
 - Put material away in cabinets

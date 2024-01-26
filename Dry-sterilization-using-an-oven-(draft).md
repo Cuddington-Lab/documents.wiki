@@ -9,7 +9,7 @@ Oven and hot material: Touching any internal parts of the oven or material place
 - Set oven to 180 °C for 3 hours, which allows for oven preheating, cooling down, and at least 1 hour of sterilization in high temperatures
 (https://www.cdc.gov/infectioncontrol/guidelines/disinfection/sterilization/other-methods.html)
 > ### How to use the oven:
-> - Keep pressing the on/off button for a few seconds for the oven to turn on
+> - Keep the on/off button pressed for a few seconds for the oven to turn on
 > - Wait for the oven will test its functioning for about 4 times (it will display "Test" on the screen)
 > - Press "menu" to activate the menu bar, then ensure the red selection is on the thermometer
 > - Use the side arrows to select the right temperature

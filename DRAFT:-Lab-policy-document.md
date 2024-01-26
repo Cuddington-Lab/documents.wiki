@@ -48,8 +48,11 @@ Susan Whyte | ESC-351C | 36394
 
 > * Fire deputy
 > * Mental health issues
+
+
 Resources:
 [Mental health of graduate students sorely overlooked](https://www.nature.com/articles/d41586-021-01751-z) (ways to cope in the box entitled "Managing mental health")
+
 > * Workplace violence
 > * Plant Operations (Maintenance and repairs): Ext. 43793 or 519-888-4813, or email pltops.maintenance@uwaterloo.ca
 

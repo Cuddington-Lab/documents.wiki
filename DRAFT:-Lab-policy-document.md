@@ -132,12 +132,22 @@ If no GSCA funding was received, reimbursements are also done via Concur system.
 
 ## How we do research
 
-### Inclusivity
+### Inclusivity (EDI)
 The lab should be a safe place for all good researchers, regardless of age, ethnicity, gender identity, sexual identity and orientation, body size, political affiliation, religion, or level of experience. However, at the same time, we must acknowledge that research is the process of questioning every detail of modelling, experiment, graphing and writing. Every member of the lab should be able to critique the research of every other member of the lab (including – or especially – that of the PI). In all cases this critique must be productive, delivered in a pleasant and collegial manner, and under no circumstances fall into _ad hominem _attacks. 
 
 Similarly, every member of the lab, regardless of identity, is entitled to a safe space in which to conduct research. Therefore all aspects of lab practice, procedures and policies can be questioned, and should be revised when they are found to negatively impact the inclusive and safe environment we are endeavouring to create.
 
 Question everything, and respect everyone.
+
+#### Feeling isolated? 
+
+If you feel unable to reach out to your lab members (We are here for you!!), it may help to read about those with similar experiences
+REF from Debora
+
+#### Training
+
+We encourage all lab members to seek out EDI training available at the university and elsewhere.
+Office of Equity, Diversity, Inclusion and Anti-Racism](https://uwaterloo.ca/equity-diversity-inclusion-anti-racism/education-and-outreach)
 
 
 

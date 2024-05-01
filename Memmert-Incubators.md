@@ -73,6 +73,28 @@ Recap of the visit for today:
 
 We can communicate with all 6 incubator from Celcius on the lab computer.
 
+Repair status as of Summer 2021
+
+1. The original unit that could never communicate with the computer still doesn't (this is the one that the dealer was supposed to modify so that it could communicate (see attached).
+2. All units that could communicate would experience constant but intermittent outages of about 1 hr from their very first use
+1. As of Feb 2020, two of the units don't work at all. The screens just flash and there is no communication.
+3. The remaining 3 units that were able to intermittently communicate with the computer, now (as of December 2020) experience simultaneous communication outages of 24-72 hours which render them useless, and for which we cannot find any internet nor computer issue.  
+
+I also note that since the units never worked properly, they were never used very much (i.e. some years they weren't used at all). So in spite of their age (9 years), I was surprised that they would all stop working in the same year. 
+
+
+1 malfunctioning since Feb 2020... flashing lights etc
+
+2 has never communicated via ethernet since purchase in 2012
+
+3 working
+
+4 malfunctioning since May 2019... flashing lights etc
+
+5 replaced ethernet connector August 2021... difficulties connecting to Celsius since then, but works once connected
+
+6 working
+
 
 # Instructions for using the Memmert incubators.
 
@@ -90,34 +112,30 @@ We can communicate with all 6 incubator from Celcius on the lab computer.
 
 __
 
-Repair status as of 2021-06
-
-1. The original unit that could never communicate with the computer still doesn't (this is the one that the dealer was supposed to modify so that it could communicate (see attached).
-2. All units that could communicate would experience constant but intermittent outages of about 1 hr from their very first use
-1. As of Feb 2020, two of the units don't work at all. The screens just flash and there is no communication.
-3. The remaining 3 units that were able to intermittently communicate with the computer, now (as of December 2020) experience simultaneous communication outages of 24-72 hours which render them useless, and for which we cannot find any internet nor computer issue.  
-
-I also note that since the units never worked properly, they were never used very much (i.e. some years they weren't used at all). So in spite of their age (9 years), I was surprised that they would all stop working in the same year. 
 
 ## Network Information
 
 There are 6 network-capable incubators, they are numbered 1-6, incubator 1 is in the bottom-left corner of the matrix, 3 is on the bottom-right, 4 is on the top-left, and 6 is on the top-right. Their networking information is currently (April 2014) taped to the front of each incubator. Here is that information once more (Incubator \# \| MAC address \| Assigned IP\|Serial No.):
 
-1 \| 08 BB CC 05 28 9D \| 129.97.24.194\| R511.0128 (malfunctioning since Feb 2020... flashing lights etc)
+1 \| 08 BB CC 05 28 9D \| 129.97.24.194\| R511.0128 
 
-2 \| 08 BB CC 05 28 A4 \| 129.97.24.191\| R511.0127(has never communicated via ethernet since purchase in 2012)
+2 \| 08 BB CC 05 28 A4 \| 129.97.24.191\| R511.0127
 
 3 \| 08 BB CC 05 28 A5 \| 129.97.24.189\| R511.0129
 
-4 \| 08 BB CC 05 28 9F \| 129.97.24.198\| R511.0379 (malfunctioning since May 2019... flashing lights etc)
+4 \| 08 BB CC 05 28 9F \| 129.97.24.198\| R511.0379 
 
-5 \| 08 BB CC 05 28 9E \| 129.97.24.197\| R511.0123 (replaced ethernet connector August 2021... difficulties connecting to Celsius since then, but works once connected)
+5 \| 08 BB CC 05 28 9E \| 129.97.24.197\| R511.0123 
 
 6 \| 08 BB CC 05 28 A3 \| 129.97.24.195\| R511.0378
 
 Each networking card\'s interface can be reached by going to their IP address in a browser on campus, and entering the relevant password. 
 
-Note that incubator #2 is unreachable in the Celcius software. The IP responds to pings, and the network interface can be reached by going to the IP address in a browser, but Celcius cannot connect to it. There is probably a problem with the connection between networking card and incubator hardware. In April 2014, Paul Miskovic and Tasker reconfigured the Incubator network so that it would work properly with the University of Waterloo network. The IP address for each incubator is statically assigned by IST right now, this seems to have stopped/considerably reduced the number of dropouts when monitoring with Celcius. As stated previously, incubator #2 is still not setup, the network card is properly connected to the network, and can be accessed at 129.97.24.191, but the incubator is not setup with the network card. This could be because of the frequent changes the networking card in incubator #2 has undergone. A Memmert technician installed a new networking card, which Paul Miskovic and Tasker could not even get the university network to recognize, so that card was replaced by the older networking card (same exact model as all other 5 incubators). The card which the network would not even recognize is currently on the shelf above the Celcius-monitoring computer (Won\'s desk).
+Note that incubator #2 is unreachable in the Celcius software. The IP responds to pings, and the network interface can be reached by going to the IP address in a browser, but Celcius cannot connect to it. There is probably a problem with the connection between networking card and incubator hardware. 
+
+In April 2014, Paul Miskovic and Tasker reconfigured the Incubator network so that it would work properly with the University of Waterloo network. The IP address for each incubator is statically assigned by IST right now, this seems to have stopped/considerably reduced the number of dropouts when monitoring with Celcius. As stated previously, incubator #2 is still not setup, the network card is properly connected to the network, and can be accessed at 129.97.24.191, but the incubator is not setup with the network card. This could be because of the frequent changes the networking card in incubator #2 has undergone. 
+
+A Memmert technician installed a new networking card, which Paul Miskovic and Tasker could not even get the university network to recognize, so that card was replaced by the older networking card (same exact model as all other 5 incubators). The card which the network would not even recognize is currently on the shelf above the Celcius-monitoring computer (Won\'s desk).
 
 ## Interacting via Celcius
 

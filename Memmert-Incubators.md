@@ -1,6 +1,23 @@
 # More recent repair history
 
 
+### Incubator status May 1, 2024
+
+Inc #1 = equipment does not turn on; LED plugged to incubator
+
+Inc #2 = Celsus is showing a "power board defective" error for Incubator# 2. This incubator is not following the set temperatures during some time periods; LED plugged to incubator
+
+Inc #3 = working normally; LED plugged to incubator
+
+Inc #4 = working normally; LED plugged to wall plug
+
+Inc #5 = working normally; LED plugged to incubator
+
+Inc #6 = working normally;; LED plugged to wall plug
+
+
+
+
 From: Dominic Chamberland Charest <[dominic.ch.ch@innovationdiagnostics.com](mailto:dominic.ch.ch@innovationdiagnostics.com)>
 Sent: May 1, 2023 4:16:30 PM (UTC-05:00) Eastern Time (US & Canada)
 
@@ -13,11 +30,8 @@ I’ll complete a quote for the repair of Incubator 1 and will check with Antoin
 
 ___
 
-Envoyé : April 6, 2023 12:00 PM
-Objet : Re: Incubator #6 is not following programmed temperatures consistently
 
-
-Here goes a summary of our incubator status:
+### Incubator status April 6, 2023
 
 Inc #1 = equipment does not turn on; LED plugged to incubator
 

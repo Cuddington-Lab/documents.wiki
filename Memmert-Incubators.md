@@ -16,7 +16,8 @@ Inc #5 = working normally; LED plugged to incubator
 Inc #6 = working normally;; LED plugged to wall plug
 
 
-
+__
+- see quote here (not final invoice) [repair quote](https://github.com/Cuddington-Lab/documents/blob/main/IDQT-20230421%20University%20of%20Waterloo.pdf)
 
 From: Dominic Chamberland Charest <[dominic.ch.ch@innovationdiagnostics.com](mailto:dominic.ch.ch@innovationdiagnostics.com)>
 Sent: May 1, 2023 4:16:30 PM (UTC-05:00) Eastern Time (US & Canada)
@@ -110,6 +111,8 @@ I also note that since the units never worked properly, they were never used ver
 5 replaced ethernet connector August 2021... difficulties connecting to Celsius since then, but works once connected
 
 6 working but problems as described above
+
+- original purchase quote [CFI quote](https://github.com/Cuddington-Lab/documents/blob/main/memmertincubatorquote.pdf)
 
 
 # Instructions for using the Memmert incubators.

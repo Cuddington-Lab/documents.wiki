@@ -1,3 +1,50 @@
+# More recent repair history
+
+
+From: Dominic Chamberland Charest <[dominic.ch.ch@innovationdiagnostics.com](mailto:dominic.ch.ch@innovationdiagnostics.com)>
+Sent: May 1, 2023 4:16:30 PM (UTC-05:00) Eastern Time (US & Canada)
+
+Subject: RE: Incubator #6 test
+
+
+We were able to fix Incubator 6 and it was able to maintain 20C while we were on site (with the lights on).
+
+___ 
+
+De : Tien Wong <[tienw.ftc@gmail.com](mailto:tienw.ftc@gmail.com)>
+Envoyé : October 20, 2022 3:23 PM
+Objet : Re: Incubator 6 bricked, Incubator 4 power board defective
+
+
+Here is a summary of my findings from yesterday’s visit:
+Incubators #4&6: Memmert IPP 500
+Report of temperature instability in both units. #4 will not reach low temperatures and gives an error “Main board faulty”. 
+
+#6 subsequently failed to turn on.
+
+Troubleshooting revealed the unit 6 requires a new transformer, and confirmed the error message on unit 4, I.E., the main board is faulty.
+
+The transformer from unit 4 was temporarily moved to unit 6 for troubleshooting purposes. This revealed similar findings to unit 4, I.E., the main board is faulty. 
+
+Suggested next steps are to replace both main boards and the transformer on unit 6.
+
+___
+ 
+From: Dominic Chamberland Charest <[dominic.ch.ch@innovationdiagnostics.com](mailto:dominic.ch.ch@innovationdiagnostics.com)>
+Sent: October 19, 2021 2:27:05 PM (UTC-05:00) Eastern Time (US & Canada)
+
+Recap of the visit for today:
+1: changed one capacitor on the power board and replaced the ethernet converter
+2:changed the ethernet converter 
+3:we did not touch it
+4:changed one capacitor on the power board and plugged the ethernet converter into the wall instead of the power bar inside of the incubator
+5:we did not touch it
+6: we have plugged the ethernet converter in the wall instead of the power bar inside of the incubator. The voltage in the 115V outlet is more stable and closer inside tolerance of the device.
+
+
+We can communicate with all 6 incubator from Celcius on the lab computer.
+
+
 # Instructions for using the Memmert incubators.
 
 ## Contents
@@ -12,6 +59,16 @@
 
 5. [HOBOware](https://github.com/Cuddington-Lab/documents/wiki/Memmert-Incubators#hoboware)
 
+__
+
+Repair status as of 2021-06
+
+1. The original unit that could never communicate with the computer still doesn't (this is the one that the dealer was supposed to modify so that it could communicate (see attached).
+2. All units that could communicate would experience constant but intermittent outages of about 1 hr from their very first use
+1. As of Feb 2020, two of the units don't work at all. The screens just flash and there is no communication.
+3. The remaining 3 units that were able to intermittently communicate with the computer, now (as of December 2020) experience simultaneous communication outages of 24-72 hours which render them useless, and for which we cannot find any internet nor computer issue.  
+
+I also note that since the units never worked properly, they were never used very much (i.e. some years they weren't used at all). So in spite of their age (9 years), I was surprised that they would all stop working in the same year. 
 
 ## Network Information
 

@@ -57,11 +57,17 @@ From: Dominic Chamberland Charest <[dominic.ch.ch@innovationdiagnostics.com](mai
 Sent: October 19, 2021 2:27:05 PM (UTC-05:00) Eastern Time (US & Canada)
 
 Recap of the visit for today:
+
 1: changed one capacitor on the power board and replaced the ethernet converter
+
 2:changed the ethernet converter 
+
 3:we did not touch it
+
 4:changed one capacitor on the power board and plugged the ethernet converter into the wall instead of the power bar inside of the incubator
+
 5:we did not touch it
+
 6: we have plugged the ethernet converter in the wall instead of the power bar inside of the incubator. The voltage in the 115V outlet is more stable and closer inside tolerance of the device.
 
 

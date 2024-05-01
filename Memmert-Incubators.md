@@ -33,7 +33,7 @@ Inc #6 = output temperatures are deviating from programmed temperatures; LED plu
 
 ___ 
 
-## See repair invoice for this item
+- See repair invoice for this item
 
 De : Tien Wong <[tienw.ftc@gmail.com](mailto:tienw.ftc@gmail.com)>
 Envoyé : October 20, 2022 3:23 PM
@@ -83,6 +83,7 @@ We can communicate with all 6 incubator from Celcius on the lab computer.
 
 I also note that since the units never worked properly, they were never used very much (i.e. some years they weren't used at all). So in spite of their age (9 years), I was surprised that they would all stop working in the same year. 
 
+### Incubator status Summer 2021
 
 1 malfunctioning since Feb 2020... flashing lights etc
 

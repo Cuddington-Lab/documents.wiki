@@ -112,6 +112,10 @@ I also note that since the units never worked properly, they were never used ver
 
 6 working but problems as described above
 
+____
+
+### 6 Memmert IPP-500 Purchased 2012
+
 - original purchase quote [CFI quote](https://github.com/Cuddington-Lab/documents/blob/main/memmertincubatorquote.pdf)
 
 

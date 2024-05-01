@@ -48,7 +48,7 @@ Inc #6 = output temperatures are deviating from programmed temperatures; LED plu
 
 ___ 
 
-- See repair invoice for this item
+- See repair invoice for this item [subsequent repair invoice](https://github.com/Cuddington-Lab/documents/blob/main/358906-1.pdf)
 
 De : Tien Wong <[tienw.ftc@gmail.com](mailto:tienw.ftc@gmail.com)>
 Envoyé : October 20, 2022 3:23 PM

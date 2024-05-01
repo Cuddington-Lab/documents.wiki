@@ -9,6 +9,29 @@ Subject: RE: Incubator #6 test
 
 We were able to fix Incubator 6 and it was able to maintain 20C while we were on site (with the lights on).
 
+I’ll complete a quote for the repair of Incubator 1 and will check with Antoine if he can quote you a new unit to compare repair cost to what a new unit would be
+
+___
+
+Envoyé : April 6, 2023 12:00 PM
+Objet : Re: Incubator #6 is not following programmed temperatures consistently
+
+
+
+Here goes a summary of our incubator status:
+
+Inc #1 = equipment does not turn on; LED plugged to incubator
+
+Inc #2 = working normally; LED plugged to incubator
+
+Inc #3 = working normally; LED plugged to incubator
+
+Inc #4 = working normally; LED plugged to wall plug
+
+Inc #5 = working normally; LED plugged to incubator
+
+Inc #6 = output temperatures are deviating from programmed temperatures; LED plugged to wall plug
+
 ___ 
 
 De : Tien Wong <[tienw.ftc@gmail.com](mailto:tienw.ftc@gmail.com)>

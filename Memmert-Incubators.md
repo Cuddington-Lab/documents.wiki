@@ -17,7 +17,6 @@ Envoyé : April 6, 2023 12:00 PM
 Objet : Re: Incubator #6 is not following programmed temperatures consistently
 
 
-
 Here goes a summary of our incubator status:
 
 Inc #1 = equipment does not turn on; LED plugged to incubator
@@ -33,6 +32,8 @@ Inc #5 = working normally; LED plugged to incubator
 Inc #6 = output temperatures are deviating from programmed temperatures; LED plugged to wall plug
 
 ___ 
+
+## See repair invoice for this item
 
 De : Tien Wong <[tienw.ftc@gmail.com](mailto:tienw.ftc@gmail.com)>
 Envoyé : October 20, 2022 3:23 PM
@@ -73,7 +74,7 @@ Recap of the visit for today:
 
 We can communicate with all 6 incubator from Celcius on the lab computer.
 
-Repair status as of Summer 2021
+## Repair status as of Summer 2021
 
 1. The original unit that could never communicate with the computer still doesn't (this is the one that the dealer was supposed to modify so that it could communicate (see attached).
 2. All units that could communicate would experience constant but intermittent outages of about 1 hr from their very first use
@@ -87,13 +88,13 @@ I also note that since the units never worked properly, they were never used ver
 
 2 has never communicated via ethernet since purchase in 2012
 
-3 working
+3 working but problems as described above
 
 4 malfunctioning since May 2019... flashing lights etc
 
 5 replaced ethernet connector August 2021... difficulties connecting to Celsius since then, but works once connected
 
-6 working
+6 working but problems as described above
 
 
 # Instructions for using the Memmert incubators.

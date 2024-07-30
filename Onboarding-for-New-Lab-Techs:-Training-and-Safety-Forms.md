@@ -31,4 +31,4 @@ Link to access training: https://uwaterloo.ca/accessibility/accessibility-traini
 
 Signed forms are stored here: https://drive.google.com/drive/folders/1L6OUngiXWd3lNeAMl7c1qKxlDOoDgski
 
-3. *[Working alone form](https://github.com/Cuddington-Lab/documents/blob/main/working_alone_template_kc_20211207.docx) (email to lab tech lead)*
+3. *[Working alone form](https://github.com/Cuddington-Lab/documents/blob/main/working_alone_KC.pdf) (email to lab tech lead)*

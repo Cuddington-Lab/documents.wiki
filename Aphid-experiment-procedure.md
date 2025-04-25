@@ -1,11 +1,12 @@
 # Aphid Experiment Procedure
 
-Updated version April 2025
-[Aphid _Experimental_Procedurel_2025.docx](https://github.com/user-attachments/files/19914877/Aphid._Experimental_Procedurel_2025.docx)
+## Updated version April 2025
 
-## Yvan
+Summary of Updated Version: Added new treatments including leaf in agar/petridish, process are the same from the 2023 version, butthere are more details on the experimental timeline and techniques. 
 
-
+Procedure: [Aphid _Experimental_Procedurel_2025.docx](https://github.com/user-attachments/files/19914877/Aphid._Experimental_Procedurel_2025.docx)
+Created on April 2025
+By Jed Yvan Gasmen
 
 
 

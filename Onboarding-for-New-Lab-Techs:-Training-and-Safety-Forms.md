@@ -12,11 +12,16 @@
  
 Link to access training: https://uwaterloo.ca/safety-office/training#Employees 
 
-5. *Accessibility Training*
+5. *Cybersecurity Training*
+ 
+Link to access training: https://uwaterloo.ca/information-systems-technology/about/policies-standards-and-guidelines/security/cyber-awareness-training
+
+6. *Accessibility Training*
  
 Link to access training: https://uwaterloo.ca/accessibility/accessibility-training 
 
-**After completed, please send a PDF copy of Workday records (Learning tab) to the lab tech lead; if Workday is not yet showing this information, you can send a screenshot of Learn that shows course completion information**
+
+**After completed, please provide a printed copy of Workday records (Learning tab) to the lab tech lead; if Workday is not yet showing this information, you can send a screenshot of Learn that shows course completion information**
 
 **Lab specific training**
 
@@ -31,4 +36,4 @@ Link to access training: https://uwaterloo.ca/accessibility/accessibility-traini
 
 Signed forms are stored here: https://drive.google.com/drive/folders/1L6OUngiXWd3lNeAMl7c1qKxlDOoDgski
 
-3. *[Working alone form](https://github.com/Cuddington-Lab/documents/blob/main/working_alone_KC.pdf) (email to lab tech lead)*
+3. *[Working alone form](https://github.com/Cuddington-Lab/documents/blob/main/working_alone_KC.pdf) (print and provide to lab tech lead)*

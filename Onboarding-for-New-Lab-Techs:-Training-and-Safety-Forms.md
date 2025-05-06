@@ -12,11 +12,11 @@
  
 Link to access training: https://uwaterloo.ca/safety-office/training#Employees 
 
-5. *Cybersecurity Training*
+6. *Cybersecurity Training*
  
 Link to access training: https://uwaterloo.ca/information-systems-technology/about/policies-standards-and-guidelines/security/cyber-awareness-training
 
-6. *Accessibility Training*
+7. *Accessibility Training*
  
 Link to access training: https://uwaterloo.ca/accessibility/accessibility-training 
 

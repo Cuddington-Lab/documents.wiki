@@ -225,3 +225,42 @@ Ensure the contents are mixed thoroughly
 
 ## Alternative procedure to maintain field-collected non-axenic cultures of duckweeds
 This procedure is to be applied to the remaining collected fronds that will not be sterilized. Maintain duckweeds in black containers to allow for light penetration only through the top (to avoid further algae proliferation). Change the pond water twice weekly (https://www.jstor.org/stable/43236327?seq=2#metadata_info_tab_contents). Keep duckweed containers under the light (growing cart).
+
+## Greenhouse experiment procedure
+
+2 weeks before experiment starts
+- Randomly select 40 colonies consisting of a mother + daughter
+- Place the fronds in 1 petri dish containing new Hoagland's media
+- Do not select clearly unhealthy individuals (e.g., with discoloration, small fronds)
+
+At the day of the experiment
+In the laminar flow room of our lab:
+- Fill in 9 small, sterilized glass jars with 100mL of Hoagland's
+- Using the sterile procedure, randomly transfer, to each jar, 40 colonies consisting of 1 mother + 1 daughter (around 80 fronds) from the source culture in the petri dish
+- Select 40 colonies in the same manner as previously and place them in a filter paper; label this filter paper as "greenhouse experiment run# X, initial"
+- Set up hobos to start recording at 12pm at the day of the experiment, or as close to that time as possible
+
+In the greenhouse:
+- Use tape to label each container with numbers from 1 to 9
+- Sort containers according to the randomization specified in the lab notebook for each experiment run
+- Fill 9 sanitized stainless steel containers with 4.9L of DI water
+- Transfer 100mL of Hoagland's and fronds to each container
+- Place hobos in each container
+- Place the heating mat probes in each container (they should be covered with water halfway through)
+- Ensure the heating mats are working properly (click on the settings button and ensure the temperature is set to 42C)
+- Take a photo of each container (move hobos away from the duckweed); save on shared folder
+- Cover containers with a mesh
+
+During the experiment
+- Take a photo of each container on Day 0, Day 4, Day 7, and Day 10
+- Move hobos away from fronds while trying not to disturb frond disposition (fronds should be gathered in a small central area as opposed to distributed all around the area)
+- Ensure all fronds are visible by zooming in
+- Save photos on shared folder
+
+Completing the experiment
+- Take photos according to previous instructions; save photos on shared folder
+- Label filter papers as "greenhouse experiment, run#, container #"
+- Place all fronds in the centre of each respective filter paper
+- Discard media, wash and dry containers, and spread ethanol 70% inside them
+- Dry hobos and save their data in the lab computer / Github
+- Place filter papers with fronds inside in the fridge, in a ziploc labeled as "to be dried"

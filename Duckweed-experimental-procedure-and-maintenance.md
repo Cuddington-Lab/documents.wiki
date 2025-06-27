@@ -246,14 +246,17 @@ In the greenhouse:
 - Fill 9 sanitized stainless steel containers with 4.9L of DI water
 - Transfer 100mL of Hoagland's and fronds to each container
 - Place hobos in each container
+- For containers to be placed on top of heating mats, ensure they are not touching the elevated area close to where the heating mat’s wire connects
+- Ensure all containers are aligned on top of the mats in approximately the same position
 - Place the heating mat probes in each container (they should be covered with water halfway through)
 - Ensure the heating mats are working properly (click on the settings button and ensure the temperature is set to 42C)
 - Take a photo of each container (move hobos away from the duckweed); save on shared folder
 - Cover containers with a mesh
 
 During the experiment
-- Take a photo of each container on Day 0, Day 4, Day 7, and Day 10
-- Move hobos away from fronds while trying not to disturb frond disposition (fronds should be gathered in a small central area as opposed to distributed all around the area)
+- Check that the HOBOs, timers, mats, and probes are properly placed and functioning every other day
+- Take a photo of each container on Day 0 and Day 10
+- When taking photos, move hobos away from fronds while trying not to disturb frond disposition (fronds should be gathered in a small central area as opposed to distributed all around the area)
 - Ensure all fronds are visible by zooming in
 - Save photos on shared folder
 

@@ -13,13 +13,13 @@ Picture source: Laird, R. A., & Barks, P. M. (2018). Skimming the surface: duckw
 Dead individuals: fronds are considered as dead when more than ~90% of their surface area has lost pigmentation.
 
 Living and dead fronds should be counted separately, as per the example below:  
-LM living: 3+5+2  
-LM dead: 0+1+2  
+LM living: 10  
+LM dead: 3  
 
 ## <span class="underline">Duckweed generation homogenization (Pre-experimental Procedure)</span>
-1. About 14 days before experiments, aseptically transfer about 100 daughter fronds of about the same size and which have not yet reproduced to a graduated 200 mL beaker containing 100 mL of Hoagland's solution. A mother frond and a daughter frond can be distinguished by the size of the root, as mother fronds have longer roots according to our observations. Label the beaker as "generation zero" (as we do not know the order of birth for the daughters we have separated)
-2. After reaching maturity (about 6-7 days later), manually separate the first daughter fronds from mother fronds by gently pressing a loop in between fronds, and subsequently transferring them to a new beaker containing growth media. Label the beaker as "generation 1"
-3. On the experiment day, select the first daughter from generation 1 mother fronds, so that the plants used in the experiments are considered as "generation 2" fronds. Ensure the first daughter selected for experiments is healthy (bright green) and mature (regular adult sized-frond)
+1. About 14 days before experiments, aseptically transfer about ~70 daughter fronds of about the same size and which have not yet reproduced to a well plate, each well containing ~2 mL of Hoagland's solution. A mother frond and a daughter frond can be distinguished by the size of the root, as mother fronds have longer roots according to our observations. Label the plate as "generation zero" (as we do not know the order of birth for the daughters we have separated)
+2. After reaching maturity (about 4-5 days later), manually separate the first daughter fronds from mother fronds by gently pressing a loop in between fronds, and subsequently transferring them to a new beaker containing growth media. Label the plate as "generation 1" and refill with media.
+3. On the experiment day, prepare a new well plate with 2ml of fresh media in each well. Select the first daughter from generation 1 mother fronds, so that the plants used in the experiments are considered as "generation 2" fronds. Ensure the first daughter selected for experiments is healthy (bright green), mature (regular adult sized-frond), and has not reproduced yet (no daughter fronds attached to it). 
 
 ## <span class="underline">Experimental Setup</span>
 
@@ -29,7 +29,7 @@ Duckweed is to be transferred in the laminar flow room (use lab key to open the 
 
 2.  Use ethanol to wipe the counter in the laminar flow room with a Kimwipe
 
-3.  Dispense \~0.5 mL of the growth medium Hoagland's solution (transparent bottle in large fridge) with a micropipette into each well of a 24-well plate. If using a well plate which already contains nutritional media, complete wells with media as needed. If using a used but empty well plate, spray it with ethanol in the laminar flow room and wait 5 minutes. Next, wipe it using a Kimwipe and proceed with nutritional media filling. 
+3.  Dispense 2 mL of the growth medium Hoagland's solution (transparent bottle in large fridge) with a micropipette into each well of a 24-well plate. If using a well plate which already contains nutritional media, complete wells with media as needed. If using a used but empty well plate, spray it with ethanol in the laminar flow room and wait 5 minutes. Next, wipe it using a Kimwipe and proceed with nutritional media filling. 
 
 4.  Select the newest source culture for field *Lemna minor* and *Landoltia punctata* in petri dishes in the duckweed storage incubator
 
